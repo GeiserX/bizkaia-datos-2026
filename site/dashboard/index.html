@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d0d0d">
+<title>Más viajes, casi el mismo horario · Bizkaibus en datos</title>
+<meta name="description" content="Bizkaibus 2020-2026: los viajes crecen mucho más que las expediciones programadas. Panel interactivo con datos de Open Data Bizkaia.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23d95926'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <p class="kicker" data-i18n="kicker">Bizkaibus, 2020-2026 · Open Data Bizkaia</p>
+    <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="lang.label">
+      <button type="button" data-lang="es" aria-pressed="true" lang="es">ES</button>
+      <button type="button" data-lang="eu" aria-pressed="false" lang="eu">EU</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero wrap" aria-labelledby="h-title">
+    <h1 id="h-title" data-i18n="title">Más viajes, casi el mismo horario</h1>
+    <p class="deck" data-i18n-tpl="deck"></p>
+    <p class="hint" data-i18n="hint.num"></p>
+    <div class="kpis" role="list">
+      <div class="kpi" role="listitem"><span class="kpi-l" data-i18n="kpi.riders"></span><span class="kpi-v" data-n-direct="riders_2025|millv"></span><span class="kpi-s" data-i18n-tpl="kpi.riders.sub"></span></div>
+      <div class="kpi" role="listitem"><span class="kpi-l" data-i18n="kpi.trips"></span><span class="kpi-v" data-n-direct="trips_matched_2025|int"></span><span class="kpi-s" data-i18n-tpl="kpi.trips.sub"></span></div>
+      <div class="kpi accent" role="listitem"><span class="kpi-l" data-i18n="kpi.rpt"></span><span class="kpi-v" data-n-direct="riders_per_trip_matched_2025|dec2"></span><span class="kpi-s" data-i18n-tpl="kpi.rpt.sub"></span></div>
+      <div class="kpi" role="listitem"><span class="kpi-l" data-i18n="kpi.km"></span><span class="kpi-v" data-n-direct="official_km_2025|millv"></span><span class="kpi-s" data-i18n-tpl="kpi.km.sub"></span></div>
+      <div class="kpi" role="listitem"><span class="kpi-l" data-i18n="kpi.fleet"></span><span class="kpi-v" data-n-direct="fleet_2025_12_31|int"></span><span class="kpi-s" data-i18n-tpl="kpi.fleet.sub"></span></div>
+    </div>
+    <p class="note" data-i18n-tpl="kpi.note"></p>
+  </section>
+
+  <section class="wrap block" id="curvas" aria-labelledby="h-s1">
+    <h2 id="h-s1" data-i18n="s1.title"></h2>
+    <p class="lead" data-i18n="s1.lead"></p>
+    <div class="grid-2">
+      <figure class="panel">
+        <figcaption data-i18n="s1.chart"></figcaption>
+        <div class="chart" id="c-index" role="img"></div>
+      </figure>
+      <figure class="panel">
+        <figcaption data-i18n="s1.rpt.chart"></figcaption>
+        <div class="chart" id="c-rpt" role="img"></div>
+        <p class="small" data-i18n="s1.rpt.lead"></p>
+      </figure>
+    </div>
+    <p class="body" data-i18n-tpl="s1.km"></p>
+  </section>
+
+  <section class="wrap block" id="meses" aria-labelledby="h-s2">
+    <h2 id="h-s2" data-i18n="s2.title"></h2>
+    <p class="lead" data-i18n-tpl="s2.lead"></p>
+    <figure class="panel">
+      <div class="controls">
+        <div class="seg" role="radiogroup" aria-labelledby="mode-l">
+          <span id="mode-l" class="ctl-l" data-i18n="s2.mode"></span>
+          <button type="button" role="radio" data-mode="total" aria-checked="true" data-i18n="s2.mode.total"></button>
+          <button type="button" role="radio" data-mode="stack" aria-checked="false" data-i18n="s2.mode.stack"></button>
+          <button type="button" role="radio" data-mode="share" aria-checked="false" data-i18n="s2.mode.share"></button>
+        </div>
+        <button type="button" class="btn play" id="play-months" aria-pressed="false"><span class="ico" aria-hidden="true">▶</span> <span data-i18n="s2.play"></span></button>
+      </div>
+      <figcaption data-i18n-tpl="s2.chart"></figcaption>
+      <div class="legend" id="legend-tix"></div>
+      <div class="chart tall" id="c-months" role="img"></div>
+    </figure>
+  </section>
+
+  <section class="wrap block" id="linea" aria-labelledby="h-s3">
+    <h2 id="h-s3" data-i18n="s3.title"></h2>
+    <p class="lead" data-i18n="s3.lead"></p>
+    <div class="search">
+      <label for="q" data-i18n="s3.search"></label>
+      <div class="combo">
+        <input id="q" type="search" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-list" data-i18n-ph="s3.placeholder">
+        <ul id="q-list" role="listbox" hidden></ul>
+      </div>
+      <div class="try"><span data-i18n="s3.try"></span>
+        <button type="button" class="chip" data-pick="line:A3136">A3136</button>
+        <button type="button" class="chip" data-pick="muni:SESTAO">Sestao</button>
+        <button type="button" class="chip" data-pick="muni:DURANGO">Durango</button>
+        <button type="button" class="chip" data-pick="muni:BERMEO">Bermeo</button>
+      </div>
+    </div>
+    <div class="explorer">
+      <figure class="panel map-panel">
+        <div class="controls">
+          <div class="seg" role="radiogroup" id="mapmode" aria-labelledby="mapmode-l">
+            <span id="mapmode-l" class="ctl-l" data-i18n="s3.color"></span>
+            <button type="button" role="radio" data-mapmode="rpt" aria-checked="true" data-i18n="s3.color.rpt"></button>
+            <button type="button" role="radio" data-mapmode="chg" aria-checked="false" data-i18n="s3.color.chg"></button>
+          </div>
+          <label class="ctl-l" for="year" data-i18n="s3.year"></label>
+          <input type="range" id="year" min="2021" max="2025" step="1" value="2025">
+          <output id="year-out" for="year">2025</output>
+          <button type="button" class="btn play" id="play-years" aria-pressed="false"><span class="ico" aria-hidden="true">▶</span> <span data-i18n="s3.play"></span></button>
+          <span class="zoom">
+            <button type="button" class="btn icon" id="zin" data-i18n-aria="s3.zoomin">+</button>
+            <button type="button" class="btn icon" id="zout" data-i18n-aria="s3.zoomout">−</button>
+            <button type="button" class="btn icon" id="zreset" data-i18n-aria="s3.reset">⤢</button>
+          </span>
+        </div>
+        <div class="legend" id="legend-map"></div>
+        <div class="chart map" id="c-map" role="img" data-i18n-aria="s3.map"></div>
+      </figure>
+      <aside class="panel card" id="card" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section class="wrap block" id="puntos" aria-labelledby="h-s4">
+    <h2 id="h-s4" data-i18n="s4.title"></h2>
+    <p class="lead" data-i18n-tpl="s4.lead"></p>
+    <div class="grid-2 wide-left">
+      <figure class="panel">
+        <div class="controls">
+          <label class="ctl-l" for="grp" data-i18n="s4.group"></label>
+          <select id="grp"></select>
+        </div>
+        <div class="chart sq" id="c-scatter" role="img"></div>
+        <p class="small" data-i18n="s4.clamp"></p>
+        <p class="small" data-i18n="s4.symlog"></p>
+        <p class="small" data-i18n="s4.weekday"></p>
+      </figure>
+      <figure class="panel">
+        <figcaption data-i18n="s4.groups"></figcaption>
+        <div class="chart" id="c-groups" role="img"></div>
+        <p class="small" data-i18n="s4.groups.lead"></p>
+      </figure>
+    </div>
+    <div class="panel callout" id="a31">
+      <h3 data-i18n="a31.title"></h3>
+      <p data-i18n-tpl="a31.body"></p>
+      <p data-i18n-tpl="a31.line"></p>
+      <p class="small" data-i18n-tpl="a31.irpf"></p>
+      <button type="button" class="btn" data-pick="line:A3136" data-i18n="a31.see"></button>
+    </div>
+  </section>
+
+  <section class="wrap block" id="red" aria-labelledby="h-hm">
+    <h2 id="h-hm" data-i18n="hm.title"></h2>
+    <p class="lead" data-i18n="hm.lead"></p>
+    <figure class="panel">
+      <figcaption data-i18n="hm.chart"></figcaption>
+      <div class="legend" id="legend-heat" data-src="scale"></div>
+      <div class="chart heat" id="c-heat" role="img"></div>
+    </figure>
+  </section>
+
+  <section class="wrap block" id="contexto" aria-labelledby="h-ctx">
+    <div class="grid-2">
+      <div class="panel callout">
+        <h2 id="h-ctx" class="h3like" data-i18n="ctx.title"></h2>
+        <p data-i18n="ctx.body"></p>
+        <p class="small"><span data-i18n="ctx.src"></span>
+          Radio Nervión, noviembre de 2026: <a href="https://www.radionervion.com/2026/11/03/quejas-por-los-retrasos-del-bizkaibus-3136-cuando-les-de-a-las-empresas-por-sancionar-o-descontarnos-quien-va-a-pagar-eso/">https://www.radionervion.com/2026/11/03/quejas-por-los-retrasos-del-bizkaibus-3136-cuando-les-de-a-las-empresas-por-sancionar-o-descontarnos-quien-va-a-pagar-eso/</a> ·
+          Deia, septiembre de 2026: <a href="https://www.deia.eus/bizkaia/2026/09/30/autobuses-bizkaibus-upv-leioa-problemas-11601445.html">https://www.deia.eus/bizkaia/2026/09/30/autobuses-bizkaibus-upv-leioa-problemas-11601445.html</a></p>
+      </div>
+      <div class="panel callout quiet">
+        <h3 data-i18n="ctx.unk.t"></h3>
+        <p data-i18n="ctx.unk"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="tabla" aria-labelledby="h-s5">
+    <h2 id="h-s5" data-i18n="s5.title"></h2>
+    <div class="controls">
+      <label class="ctl-l" for="tfilter" data-i18n="s5.filter"></label>
+      <input id="tfilter" type="search" autocomplete="off">
+    </div>
+    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="h-s5">
+      <table id="t-lines"><caption data-i18n="s5.caption"></caption><thead></thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <section class="wrap block method" id="metodo" aria-labelledby="h-m">
+    <h2 id="h-m" data-i18n="m.title"></h2>
+    <p class="lead" data-i18n="m.lead"></p>
+    <div class="mgrid">
+      <div class="mitem"><h3 data-i18n="m.cov.t"></h3><p data-i18n-tpl="m.cov"></p></div>
+      <div class="mitem"><h3 data-i18n="m.val.t"></h3><p data-i18n-tpl="m.val"></p></div>
+      <div class="mitem"><h3 data-i18n="m.occ.t"></h3><p data-i18n-tpl="m.occ"></p></div>
+      <div class="mitem"><h3 data-i18n="m.km.t"></h3><p data-i18n-tpl="m.km"></p></div>
+      <div class="mitem"><h3 data-i18n="m.fleet.t"></h3><p data-i18n-tpl="m.fleet"></p></div>
+      <div class="mitem"><h3 data-i18n="m.base.t"></h3><p data-i18n-tpl="m.base"></p></div>
+      <div class="mitem"><h3 data-i18n="m.pol.t"></h3><p data-i18n-tpl="m.pol"></p></div>
+      <div class="mitem"><h3 data-i18n="m.chk.t"></h3><p data-i18n-tpl="m.chk"></p></div>
+      <div class="mitem"><h3 data-i18n="m.tix.t"></h3><p data-i18n-tpl="m.tix"></p></div>
+      <div class="mitem"><h3 data-i18n="m.irpf.t"></h3><p data-i18n-tpl="m.irpf"></p></div>
+      <div class="mitem"><h3 data-i18n="m.pipe.t"></h3><p data-i18n-tpl="m.pipe"></p></div>
+    </div>
+
+    <h3 class="sub" data-i18n="dl.title"></h3>
+    <p data-i18n="dl.lead"></p>
+    <ul class="downloads" id="downloads"></ul>
+
+    <h3 class="sub" data-i18n="src.title"></h3>
+    <ul class="sources" id="fuentes">
+      <li>Open Data Bizkaia, «Bizkaibus», personas viajeras por tipo de título: <a href="https://www.opendatabizkaia.eus/es/dataset/bizkaibus">https://www.opendatabizkaia.eus/es/dataset/bizkaibus</a></li>
+      <li>Open Data Bizkaia, «Bizkaibus: expediciones y refuerzos»: <a href="https://www.opendatabizkaia.eus/es/dataset/bizkaibus-expediciones-refuerzos">https://www.opendatabizkaia.eus/es/dataset/bizkaibus-expediciones-refuerzos</a></li>
+      <li>Open Data Bizkaia, «Información geográfica de rutas y paradas de Bizkaibus»: <a href="https://www.opendatabizkaia.eus/es/dataset/informacion-geografica-de-rutas-y-paradas-de-bizkaibus">https://www.opendatabizkaia.eus/es/dataset/informacion-geografica-de-rutas-y-paradas-de-bizkaibus</a></li>
+      <li>Open Data Bizkaia, «Memoria anual Hacienda Foral: IRPF», tabla AV111: <a href="https://www.opendatabizkaia.eus/es/dataset/memoria-anual-hacienda-foral-irpf">https://www.opendatabizkaia.eus/es/dataset/memoria-anual-hacienda-foral-irpf</a></li>
+      <li>Diputación Foral de Bizkaia, Memoria Bizkaibus 2024: <a href="https://www.bizkaia.eus/documents/d/bizkaibus/05-memoria-2024_c">https://www.bizkaia.eus/documents/d/bizkaibus/05-memoria-2024_c</a></li>
+      <li>Diputación Foral de Bizkaia, Memoria Bizkaibus 2025: <a href="https://www.bizkaia.eus/documents/d/bizkaibus/05-memoria-2025_c">https://www.bizkaia.eus/documents/d/bizkaibus/05-memoria-2025_c</a></li>
+      <li>Glosario Bizkaibus de Open Data Bizkaia: <a href="https://gardentasuna.bizkaia.eus/documents/d/gardentasuna/open-data-bizkaia-glosario-bizkaibus">https://gardentasuna.bizkaia.eus/documents/d/gardentasuna/open-data-bizkaia-glosario-bizkaibus</a></li>
+      <li id="src-events"></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p data-i18n="foot.by"></p>
+  <p><span data-i18n="foot.lib"></span> <a href="vendor/d3-LICENSE.txt">vendor/d3-LICENSE.txt</a></p>
+  <p id="foot-repo" hidden><span data-i18n="foot.repo"></span> <a href=""></a></p>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<div id="pop" class="pop" role="dialog" aria-modal="false" aria-labelledby="pop-h" hidden>
+  <div class="pop-head"><strong id="pop-h"></strong><button type="button" class="btn icon" id="pop-x" data-i18n-aria="pop.close">×</button></div>
+  <div id="pop-b"></div>
+</div>
+<noscript><p class="wrap" data-i18n="noscript">Este panel necesita JavaScript. Los datos están en la carpeta data/.</p></noscript>
+
+<script src="vendor/d3-7.9.0.min.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

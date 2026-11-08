@@ -1,0 +1,625 @@
+year,month,family,riders
+2020,1,BAT / MUGI,0
+2020,1,Bidai 50 / 70 / Oro,0
+2020,1,Bilbao Bizkaia Card,99
+2020,1,Billete ocasional,183475
+2020,1,Creditrans,1345921
+2020,1,Gazte 70 / Gazte Oro,178983
+2020,1,Gizatrans,382118
+2020,1,Otros,89300
+2020,2,BAT / MUGI,0
+2020,2,Bidai 50 / 70 / Oro,0
+2020,2,Bilbao Bizkaia Card,116
+2020,2,Billete ocasional,184013
+2020,2,Creditrans,1373584
+2020,2,Gazte 70 / Gazte Oro,261004
+2020,2,Gizatrans,384151
+2020,2,Otros,88730
+2020,3,BAT / MUGI,0
+2020,3,Bidai 50 / 70 / Oro,0
+2020,3,Bilbao Bizkaia Card,71
+2020,3,Billete ocasional,75548
+2020,3,Creditrans,680013
+2020,3,Gazte 70 / Gazte Oro,121506
+2020,3,Gizatrans,154302
+2020,3,Otros,38832
+2020,4,BAT / MUGI,0
+2020,4,Bidai 50 / 70 / Oro,0
+2020,4,Bilbao Bizkaia Card,0
+2020,4,Billete ocasional,35
+2020,4,Creditrans,176246
+2020,4,Gazte 70 / Gazte Oro,3897
+2020,4,Gizatrans,18113
+2020,4,Otros,3690
+2020,5,BAT / MUGI,0
+2020,5,Bidai 50 / 70 / Oro,0
+2020,5,Bilbao Bizkaia Card,0
+2020,5,Billete ocasional,383
+2020,5,Creditrans,428197
+2020,5,Gazte 70 / Gazte Oro,10295
+2020,5,Gizatrans,77567
+2020,5,Otros,8821
+2020,6,BAT / MUGI,0
+2020,6,Bidai 50 / 70 / Oro,0
+2020,6,Bilbao Bizkaia Card,2
+2020,6,Billete ocasional,1129
+2020,6,Creditrans,929853
+2020,6,Gazte 70 / Gazte Oro,36691
+2020,6,Gizatrans,204340
+2020,6,Otros,31140
+2020,7,BAT / MUGI,0
+2020,7,Bidai 50 / 70 / Oro,0
+2020,7,Bilbao Bizkaia Card,50
+2020,7,Billete ocasional,8090
+2020,7,Creditrans,1119501
+2020,7,Gazte 70 / Gazte Oro,47962
+2020,7,Gizatrans,238809
+2020,7,Otros,39200
+2020,8,BAT / MUGI,0
+2020,8,Bidai 50 / 70 / Oro,0
+2020,8,Bilbao Bizkaia Card,30
+2020,8,Billete ocasional,10654
+2020,8,Creditrans,864954
+2020,8,Gazte 70 / Gazte Oro,34362
+2020,8,Gizatrans,185115
+2020,8,Otros,31628
+2020,9,BAT / MUGI,0
+2020,9,Bidai 50 / 70 / Oro,0
+2020,9,Bilbao Bizkaia Card,21
+2020,9,Billete ocasional,10172
+2020,9,Creditrans,1177414
+2020,9,Gazte 70 / Gazte Oro,120866
+2020,9,Gizatrans,230807
+2020,9,Otros,42442
+2020,10,BAT / MUGI,0
+2020,10,Bidai 50 / 70 / Oro,0
+2020,10,Bilbao Bizkaia Card,22
+2020,10,Billete ocasional,8190
+2020,10,Creditrans,1181669
+2020,10,Gazte 70 / Gazte Oro,197127
+2020,10,Gizatrans,217753
+2020,10,Otros,44952
+2020,11,BAT / MUGI,0
+2020,11,Bidai 50 / 70 / Oro,0
+2020,11,Bilbao Bizkaia Card,0
+2020,11,Billete ocasional,2870
+2020,11,Creditrans,1001860
+2020,11,Gazte 70 / Gazte Oro,172599
+2020,11,Gizatrans,161776
+2020,11,Otros,39136
+2020,12,BAT / MUGI,0
+2020,12,Bidai 50 / 70 / Oro,0
+2020,12,Bilbao Bizkaia Card,0
+2020,12,Billete ocasional,11791
+2020,12,Creditrans,1020831
+2020,12,Gazte 70 / Gazte Oro,113406
+2020,12,Gizatrans,188279
+2020,12,Otros,42831
+2021,1,BAT / MUGI,0
+2021,1,Bidai 50 / 70 / Oro,0
+2021,1,Bilbao Bizkaia Card,0
+2021,1,Billete ocasional,32926
+2021,1,Creditrans,955816
+2021,1,Gazte 70 / Gazte Oro,111342
+2021,1,Gizatrans,163004
+2021,1,Otros,45418
+2021,2,BAT / MUGI,0
+2021,2,Bidai 50 / 70 / Oro,0
+2021,2,Bilbao Bizkaia Card,0
+2021,2,Billete ocasional,37946
+2021,2,Creditrans,957350
+2021,2,Gazte 70 / Gazte Oro,149413
+2021,2,Gizatrans,151514
+2021,2,Otros,50294
+2021,3,BAT / MUGI,0
+2021,3,Bidai 50 / 70 / Oro,0
+2021,3,Bilbao Bizkaia Card,0
+2021,3,Billete ocasional,56944
+2021,3,Creditrans,1146829
+2021,3,Gazte 70 / Gazte Oro,162390
+2021,3,Gizatrans,225919
+2021,3,Otros,64615
+2021,4,BAT / MUGI,0
+2021,4,Bidai 50 / 70 / Oro,0
+2021,4,Bilbao Bizkaia Card,0
+2021,4,Billete ocasional,58583
+2021,4,Creditrans,1003801
+2021,4,Gazte 70 / Gazte Oro,132418
+2021,4,Gizatrans,202601
+2021,4,Otros,57261
+2021,5,BAT / MUGI,0
+2021,5,Bidai 50 / 70 / Oro,0
+2021,5,Bilbao Bizkaia Card,12
+2021,5,Billete ocasional,72565
+2021,5,Creditrans,1154393
+2021,5,Gazte 70 / Gazte Oro,139726
+2021,5,Gizatrans,257228
+2021,5,Otros,64308
+2021,6,BAT / MUGI,0
+2021,6,Bidai 50 / 70 / Oro,0
+2021,6,Bilbao Bizkaia Card,32
+2021,6,Billete ocasional,95267
+2021,6,Creditrans,1230783
+2021,6,Gazte 70 / Gazte Oro,90746
+2021,6,Gizatrans,279143
+2021,6,Otros,63343
+2021,7,BAT / MUGI,0
+2021,7,Bidai 50 / 70 / Oro,0
+2021,7,Bilbao Bizkaia Card,197
+2021,7,Billete ocasional,119399
+2021,7,Creditrans,1158669
+2021,7,Gazte 70 / Gazte Oro,61199
+2021,7,Gizatrans,266559
+2021,7,Otros,63480
+2021,8,BAT / MUGI,0
+2021,8,Bidai 50 / 70 / Oro,0
+2021,8,Bilbao Bizkaia Card,252
+2021,8,Billete ocasional,126050
+2021,8,Creditrans,918749
+2021,8,Gazte 70 / Gazte Oro,40083
+2021,8,Gizatrans,226061
+2021,8,Otros,53876
+2021,9,BAT / MUGI,0
+2021,9,Bidai 50 / 70 / Oro,0
+2021,9,Bilbao Bizkaia Card,147
+2021,9,Billete ocasional,124736
+2021,9,Creditrans,1249500
+2021,9,Gazte 70 / Gazte Oro,154618
+2021,9,Gizatrans,270972
+2021,9,Otros,68683
+2021,10,BAT / MUGI,0
+2021,10,Bidai 50 / 70 / Oro,0
+2021,10,Bilbao Bizkaia Card,84
+2021,10,Billete ocasional,126392
+2021,10,Creditrans,1294693
+2021,10,Gazte 70 / Gazte Oro,233018
+2021,10,Gizatrans,297521
+2021,10,Otros,70965
+2021,11,BAT / MUGI,0
+2021,11,Bidai 50 / 70 / Oro,0
+2021,11,Bilbao Bizkaia Card,71
+2021,11,Billete ocasional,114561
+2021,11,Creditrans,1295383
+2021,11,Gazte 70 / Gazte Oro,257909
+2021,11,Gizatrans,284434
+2021,11,Otros,68631
+2021,12,BAT / MUGI,0
+2021,12,Bidai 50 / 70 / Oro,0
+2021,12,Bilbao Bizkaia Card,47
+2021,12,Billete ocasional,117461
+2021,12,Creditrans,1194494
+2021,12,Gazte 70 / Gazte Oro,153302
+2021,12,Gizatrans,268624
+2021,12,Otros,64490
+2022,1,BAT / MUGI,0
+2022,1,Bidai 50 / 70 / Oro,0
+2022,1,Bilbao Bizkaia Card,32
+2022,1,Billete ocasional,101475
+2022,1,Creditrans,1105258
+2022,1,Gazte 70 / Gazte Oro,145915
+2022,1,Gizatrans,253039
+2022,1,Otros,61247
+2022,2,BAT / MUGI,0
+2022,2,Bidai 50 / 70 / Oro,0
+2022,2,Bilbao Bizkaia Card,32
+2022,2,Billete ocasional,105225
+2022,2,Creditrans,1210220
+2022,2,Gazte 70 / Gazte Oro,224925
+2022,2,Gizatrans,274273
+2022,2,Otros,67169
+2022,3,BAT / MUGI,0
+2022,3,Bidai 50 / 70 / Oro,0
+2022,3,Bilbao Bizkaia Card,116
+2022,3,Billete ocasional,124224
+2022,3,Creditrans,1416152
+2022,3,Gazte 70 / Gazte Oro,258923
+2022,3,Gizatrans,327193
+2022,3,Otros,76868
+2022,4,BAT / MUGI,0
+2022,4,Bidai 50 / 70 / Oro,0
+2022,4,Bilbao Bizkaia Card,168
+2022,4,Billete ocasional,136900
+2022,4,Creditrans,1181415
+2022,4,Gazte 70 / Gazte Oro,154448
+2022,4,Gizatrans,273671
+2022,4,Otros,65509
+2022,5,BAT / MUGI,0
+2022,5,Bidai 50 / 70 / Oro,0
+2022,5,Bilbao Bizkaia Card,144
+2022,5,Billete ocasional,152011
+2022,5,Creditrans,1386658
+2022,5,Gazte 70 / Gazte Oro,194083
+2022,5,Gizatrans,333482
+2022,5,Otros,76955
+2022,6,BAT / MUGI,0
+2022,6,Bidai 50 / 70 / Oro,0
+2022,6,Bilbao Bizkaia Card,318
+2022,6,Billete ocasional,163209
+2022,6,Creditrans,1383656
+2022,6,Gazte 70 / Gazte Oro,105250
+2022,6,Gizatrans,332178
+2022,6,Otros,77188
+2022,7,BAT / MUGI,0
+2022,7,Bidai 50 / 70 / Oro,0
+2022,7,Bilbao Bizkaia Card,233
+2022,7,Billete ocasional,184833
+2022,7,Creditrans,1264966
+2022,7,Gazte 70 / Gazte Oro,69314
+2022,7,Gizatrans,309255
+2022,7,Otros,70146
+2022,8,BAT / MUGI,0
+2022,8,Bidai 50 / 70 / Oro,0
+2022,8,Bilbao Bizkaia Card,210
+2022,8,Billete ocasional,183747
+2022,8,Creditrans,1120545
+2022,8,Gazte 70 / Gazte Oro,49913
+2022,8,Gizatrans,277256
+2022,8,Otros,65204
+2022,9,BAT / MUGI,0
+2022,9,Bidai 50 / 70 / Oro,0
+2022,9,Bilbao Bizkaia Card,134
+2022,9,Billete ocasional,133268
+2022,9,Creditrans,1475395
+2022,9,Gazte 70 / Gazte Oro,209229
+2022,9,Gizatrans,323205
+2022,9,Otros,74333
+2022,10,BAT / MUGI,0
+2022,10,Bidai 50 / 70 / Oro,0
+2022,10,Bilbao Bizkaia Card,141
+2022,10,Billete ocasional,119486
+2022,10,Creditrans,1522701
+2022,10,Gazte 70 / Gazte Oro,264104
+2022,10,Gizatrans,346374
+2022,10,Otros,76276
+2022,11,BAT / MUGI,0
+2022,11,Bidai 50 / 70 / Oro,0
+2022,11,Bilbao Bizkaia Card,44
+2022,11,Billete ocasional,94698
+2022,11,Creditrans,1458488
+2022,11,Gazte 70 / Gazte Oro,263233
+2022,11,Gizatrans,328903
+2022,11,Otros,70111
+2022,12,BAT / MUGI,0
+2022,12,Bidai 50 / 70 / Oro,0
+2022,12,Bilbao Bizkaia Card,48
+2022,12,Billete ocasional,98910
+2022,12,Creditrans,1354060
+2022,12,Gazte 70 / Gazte Oro,162710
+2022,12,Gizatrans,304253
+2022,12,Otros,69047
+2023,1,BAT / MUGI,0
+2023,1,Bidai 50 / 70 / Oro,0
+2023,1,Bilbao Bizkaia Card,1
+2023,1,Billete ocasional,86955
+2023,1,Creditrans,1311029
+2023,1,Gazte 70 / Gazte Oro,156814
+2023,1,Gizatrans,286186
+2023,1,Otros,64597
+2023,2,BAT / MUGI,0
+2023,2,Bidai 50 / 70 / Oro,0
+2023,2,Bilbao Bizkaia Card,36
+2023,2,Billete ocasional,85716
+2023,2,Creditrans,1327180
+2023,2,Gazte 70 / Gazte Oro,209438
+2023,2,Gizatrans,290979
+2023,2,Otros,64516
+2023,3,BAT / MUGI,0
+2023,3,Bidai 50 / 70 / Oro,0
+2023,3,Bilbao Bizkaia Card,52
+2023,3,Billete ocasional,96227
+2023,3,Creditrans,1511352
+2023,3,Gazte 70 / Gazte Oro,238851
+2023,3,Gizatrans,342169
+2023,3,Otros,74901
+2023,4,BAT / MUGI,0
+2023,4,Bidai 50 / 70 / Oro,0
+2023,4,Bilbao Bizkaia Card,107
+2023,4,Billete ocasional,112206
+2023,4,Creditrans,1302725
+2023,4,Gazte 70 / Gazte Oro,151182
+2023,4,Gizatrans,303236
+2023,4,Otros,69559
+2023,5,BAT / MUGI,0
+2023,5,Bidai 50 / 70 / Oro,0
+2023,5,Bilbao Bizkaia Card,188
+2023,5,Billete ocasional,129523
+2023,5,Creditrans,1601444
+2023,5,Gazte 70 / Gazte Oro,195191
+2023,5,Gizatrans,368447
+2023,5,Otros,80690
+2023,6,BAT / MUGI,0
+2023,6,Bidai 50 / 70 / Oro,0
+2023,6,Bilbao Bizkaia Card,168
+2023,6,Billete ocasional,132996
+2023,6,Creditrans,1607752
+2023,6,Gazte 70 / Gazte Oro,117571
+2023,6,Gizatrans,374094
+2023,6,Otros,81405
+2023,7,BAT / MUGI,0
+2023,7,Bidai 50 / 70 / Oro,0
+2023,7,Bilbao Bizkaia Card,213
+2023,7,Billete ocasional,156971
+2023,7,Creditrans,1475066
+2023,7,Gazte 70 / Gazte Oro,68312
+2023,7,Gizatrans,341415
+2023,7,Otros,77078
+2023,8,BAT / MUGI,0
+2023,8,Bidai 50 / 70 / Oro,0
+2023,8,Bilbao Bizkaia Card,228
+2023,8,Billete ocasional,161117
+2023,8,Creditrans,1344015
+2023,8,Gazte 70 / Gazte Oro,56839
+2023,8,Gizatrans,299020
+2023,8,Otros,70399
+2023,9,BAT / MUGI,0
+2023,9,Bidai 50 / 70 / Oro,0
+2023,9,Bilbao Bizkaia Card,151
+2023,9,Billete ocasional,150871
+2023,9,Creditrans,1712950
+2023,9,Gazte 70 / Gazte Oro,223432
+2023,9,Gizatrans,350443
+2023,9,Otros,79666
+2023,10,BAT / MUGI,0
+2023,10,Bidai 50 / 70 / Oro,0
+2023,10,Bilbao Bizkaia Card,134
+2023,10,Billete ocasional,139535
+2023,10,Creditrans,1772593
+2023,10,Gazte 70 / Gazte Oro,278369
+2023,10,Gizatrans,384906
+2023,10,Otros,92958
+2023,11,BAT / MUGI,0
+2023,11,Bidai 50 / 70 / Oro,0
+2023,11,Bilbao Bizkaia Card,80
+2023,11,Billete ocasional,110656
+2023,11,Creditrans,1733708
+2023,11,Gazte 70 / Gazte Oro,294269
+2023,11,Gizatrans,384177
+2023,11,Otros,85748
+2023,12,BAT / MUGI,0
+2023,12,Bidai 50 / 70 / Oro,0
+2023,12,Bilbao Bizkaia Card,53
+2023,12,Billete ocasional,114573
+2023,12,Creditrans,1612082
+2023,12,Gazte 70 / Gazte Oro,186598
+2023,12,Gizatrans,360859
+2023,12,Otros,84015
+2024,1,BAT / MUGI,0
+2024,1,Bidai 50 / 70 / Oro,96521
+2024,1,Bilbao Bizkaia Card,81
+2024,1,Billete ocasional,111276
+2024,1,Creditrans,1550518
+2024,1,Gazte 70 / Gazte Oro,206977
+2024,1,Gizatrans,376850
+2024,1,Otros,71020
+2024,2,BAT / MUGI,0
+2024,2,Bidai 50 / 70 / Oro,102747
+2024,2,Bilbao Bizkaia Card,77
+2024,2,Billete ocasional,105389
+2024,2,Creditrans,1649432
+2024,2,Gazte 70 / Gazte Oro,245694
+2024,2,Gizatrans,373489
+2024,2,Otros,70653
+2024,3,BAT / MUGI,0
+2024,3,Bidai 50 / 70 / Oro,127893
+2024,3,Bilbao Bizkaia Card,97
+2024,3,Billete ocasional,112888
+2024,3,Creditrans,1548372
+2024,3,Gazte 70 / Gazte Oro,235410
+2024,3,Gizatrans,373638
+2024,3,Otros,70675
+2024,4,BAT / MUGI,0
+2024,4,Bidai 50 / 70 / Oro,147156
+2024,4,Bilbao Bizkaia Card,140
+2024,4,Billete ocasional,126523
+2024,4,Creditrans,1650417
+2024,4,Gazte 70 / Gazte Oro,236861
+2024,4,Gizatrans,399797
+2024,4,Otros,78659
+2024,5,BAT / MUGI,0
+2024,5,Bidai 50 / 70 / Oro,170951
+2024,5,Bilbao Bizkaia Card,240
+2024,5,Billete ocasional,138059
+2024,5,Creditrans,1710426
+2024,5,Gazte 70 / Gazte Oro,228798
+2024,5,Gizatrans,424402
+2024,5,Otros,81732
+2024,6,BAT / MUGI,0
+2024,6,Bidai 50 / 70 / Oro,156834
+2024,6,Bilbao Bizkaia Card,106
+2024,6,Billete ocasional,137472
+2024,6,Creditrans,1645201
+2024,6,Gazte 70 / Gazte Oro,139263
+2024,6,Gizatrans,403947
+2024,6,Otros,79499
+2024,7,BAT / MUGI,2119
+2024,7,Bidai 50 / 70 / Oro,143154
+2024,7,Bilbao Bizkaia Card,106
+2024,7,Billete ocasional,153806
+2024,7,Creditrans,1621354
+2024,7,Gazte 70 / Gazte Oro,102507
+2024,7,Gizatrans,390474
+2024,7,Otros,82024
+2024,8,BAT / MUGI,2467
+2024,8,Bidai 50 / 70 / Oro,108093
+2024,8,Bilbao Bizkaia Card,103
+2024,8,Billete ocasional,156736
+2024,8,Creditrans,1400941
+2024,8,Gazte 70 / Gazte Oro,71136
+2024,8,Gizatrans,337116
+2024,8,Otros,70134
+2024,9,BAT / MUGI,2266
+2024,9,Bidai 50 / 70 / Oro,198748
+2024,9,Bilbao Bizkaia Card,139
+2024,9,Billete ocasional,146184
+2024,9,Creditrans,1701525
+2024,9,Gazte 70 / Gazte Oro,258101
+2024,9,Gizatrans,382641
+2024,9,Otros,77986
+2024,10,BAT / MUGI,2573
+2024,10,Bidai 50 / 70 / Oro,241991
+2024,10,Bilbao Bizkaia Card,185
+2024,10,Billete ocasional,135527
+2024,10,Creditrans,1792279
+2024,10,Gazte 70 / Gazte Oro,349164
+2024,10,Gizatrans,418689
+2024,10,Otros,78942
+2024,11,BAT / MUGI,2415
+2024,11,Bidai 50 / 70 / Oro,233490
+2024,11,Bilbao Bizkaia Card,59
+2024,11,Billete ocasional,108563
+2024,11,Creditrans,1644586
+2024,11,Gazte 70 / Gazte Oro,315372
+2024,11,Gizatrans,414557
+2024,11,Otros,76283
+2024,12,BAT / MUGI,2599
+2024,12,Bidai 50 / 70 / Oro,195015
+2024,12,Bilbao Bizkaia Card,68
+2024,12,Billete ocasional,108607
+2024,12,Creditrans,1600555
+2024,12,Gazte 70 / Gazte Oro,224048
+2024,12,Gizatrans,391898
+2024,12,Otros,77303
+2025,1,BAT / MUGI,2345
+2025,1,Bidai 50 / 70 / Oro,218754
+2025,1,Bilbao Bizkaia Card,45
+2025,1,Billete ocasional,98892
+2025,1,Creditrans,1599446
+2025,1,Gazte 70 / Gazte Oro,230286
+2025,1,Gizatrans,393915
+2025,1,Otros,76057
+2025,2,BAT / MUGI,2414
+2025,2,Bidai 50 / 70 / Oro,253078
+2025,2,Bilbao Bizkaia Card,77
+2025,2,Billete ocasional,99644
+2025,2,Creditrans,1647000
+2025,2,Gazte 70 / Gazte Oro,303922
+2025,2,Gizatrans,406170
+2025,2,Otros,73770
+2025,3,BAT / MUGI,2920
+2025,3,Bidai 50 / 70 / Oro,276843
+2025,3,Bilbao Bizkaia Card,140
+2025,3,Billete ocasional,110448
+2025,3,Creditrans,1724800
+2025,3,Gazte 70 / Gazte Oro,305106
+2025,3,Gizatrans,425282
+2025,3,Otros,78236
+2025,4,BAT / MUGI,3571
+2025,4,Bidai 50 / 70 / Oro,234448
+2025,4,Bilbao Bizkaia Card,137
+2025,4,Billete ocasional,114249
+2025,4,Creditrans,1594401
+2025,4,Gazte 70 / Gazte Oro,222218
+2025,4,Gizatrans,394881
+2025,4,Otros,74547
+2025,5,BAT / MUGI,3405
+2025,5,Bidai 50 / 70 / Oro,273735
+2025,5,Bilbao Bizkaia Card,228
+2025,5,Billete ocasional,125923
+2025,5,Creditrans,1785884
+2025,5,Gazte 70 / Gazte Oro,244322
+2025,5,Gizatrans,444025
+2025,5,Otros,81248
+2025,6,BAT / MUGI,6131
+2025,6,Bidai 50 / 70 / Oro,249219
+2025,6,Bilbao Bizkaia Card,234
+2025,6,Billete ocasional,118865
+2025,6,Creditrans,1769494
+2025,6,Gazte 70 / Gazte Oro,151946
+2025,6,Gizatrans,427043
+2025,6,Otros,81698
+2025,7,BAT / MUGI,2990
+2025,7,Bidai 50 / 70 / Oro,226870
+2025,7,Bilbao Bizkaia Card,216
+2025,7,Billete ocasional,127657
+2025,7,Creditrans,1707078
+2025,7,Gazte 70 / Gazte Oro,113365
+2025,7,Gizatrans,423226
+2025,7,Otros,80381
+2025,8,BAT / MUGI,3114
+2025,8,Bidai 50 / 70 / Oro,172700
+2025,8,Bilbao Bizkaia Card,159
+2025,8,Billete ocasional,128603
+2025,8,Creditrans,1476952
+2025,8,Gazte 70 / Gazte Oro,82958
+2025,8,Gizatrans,359836
+2025,8,Otros,71484
+2025,9,BAT / MUGI,3535
+2025,9,Bidai 50 / 70 / Oro,299585
+2025,9,Bilbao Bizkaia Card,188
+2025,9,Billete ocasional,122869
+2025,9,Creditrans,1835973
+2025,9,Gazte 70 / Gazte Oro,276800
+2025,9,Gizatrans,423007
+2025,9,Otros,82171
+2025,10,BAT / MUGI,3363
+2025,10,Bidai 50 / 70 / Oro,367606
+2025,10,Bilbao Bizkaia Card,39
+2025,10,Billete ocasional,117812
+2025,10,Creditrans,1888522
+2025,10,Gazte 70 / Gazte Oro,374399
+2025,10,Gizatrans,473442
+2025,10,Otros,84725
+2025,11,BAT / MUGI,3096
+2025,11,Bidai 50 / 70 / Oro,339727
+2025,11,Bilbao Bizkaia Card,53
+2025,11,Billete ocasional,90051
+2025,11,Creditrans,1710676
+2025,11,Gazte 70 / Gazte Oro,344121
+2025,11,Gizatrans,433198
+2025,11,Otros,77251
+2025,12,BAT / MUGI,3424
+2025,12,Bidai 50 / 70 / Oro,282760
+2025,12,Bilbao Bizkaia Card,42
+2025,12,Billete ocasional,85289
+2025,12,Creditrans,1886454
+2025,12,Gazte 70 / Gazte Oro,254996
+2025,12,Gizatrans,436090
+2025,12,Otros,82004
+2026,1,BAT / MUGI,7357
+2026,1,Bidai 50 / 70 / Oro,295691
+2026,1,Bilbao Bizkaia Card,44
+2026,1,Billete ocasional,75320
+2026,1,Creditrans,1667207
+2026,1,Gazte 70 / Gazte Oro,253468
+2026,1,Gizatrans,420351
+2026,1,Otros,74164
+2026,2,BAT / MUGI,8328
+2026,2,Bidai 50 / 70 / Oro,339982
+2026,2,Bilbao Bizkaia Card,32
+2026,2,Billete ocasional,75354
+2026,2,Creditrans,1659764
+2026,2,Gazte 70 / Gazte Oro,322392
+2026,2,Gizatrans,421158
+2026,2,Otros,75281
+2026,3,BAT / MUGI,24589
+2026,3,Bidai 50 / 70 / Oro,354555
+2026,3,Bilbao Bizkaia Card,62
+2026,3,Billete ocasional,85270
+2026,3,Creditrans,1748578
+2026,3,Gazte 70 / Gazte Oro,322602
+2026,3,Gizatrans,450895
+2026,3,Otros,81817
+2026,4,BAT / MUGI,22893
+2026,4,Bidai 50 / 70 / Oro,332058
+2026,4,Bilbao Bizkaia Card,178
+2026,4,Billete ocasional,102693
+2026,4,Creditrans,1747833
+2026,4,Gazte 70 / Gazte Oro,277781
+2026,4,Gizatrans,443983
+2026,4,Otros,81504
+2026,5,BAT / MUGI,21913
+2026,5,Bidai 50 / 70 / Oro,366680
+2026,5,Bilbao Bizkaia Card,154
+2026,5,Billete ocasional,116611
+2026,5,Creditrans,1866386
+2026,5,Gazte 70 / Gazte Oro,278627
+2026,5,Gizatrans,468904
+2026,5,Otros,87013
+2026,6,BAT / MUGI,25557
+2026,6,Bidai 50 / 70 / Oro,354071
+2026,6,Bilbao Bizkaia Card,411
+2026,6,Billete ocasional,106323
+2026,6,Creditrans,2015539
+2026,6,Gazte 70 / Gazte Oro,196634
+2026,6,Gizatrans,480770
+2026,6,Otros,87345

@@ -1,0 +1,1323 @@
+[
+ {
+  "id": "barik_discount_pct_2022_09",
+  "value": 50,
+  "unit": "%",
+  "label_es": "Descuento en los títulos Barik de Bizkaibus (Creditrans y Gizatrans) del 2022-09-01 al 2025-06-30",
+  "definition": "Rebaja sobre la tarifa de los títulos que se pagan con la tarjeta Barik, según los acuerdos de la Diputación y la prensa citada.",
+  "datasets": [
+   "DFB:acuerdos-descuentos-barik-bizkaibus"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es un dato de ODB: fechas y porcentaje vienen de las fuentes de events.json. El periodo une varias prórrogas sin interrupción."
+ },
+ {
+  "id": "barik_discount_pct_2025_07",
+  "value": 40,
+  "unit": "%",
+  "label_es": "Descuento en los títulos Barik de Bizkaibus (Creditrans y Gizatrans) del 2025-07-01 al 2026-12-31",
+  "definition": "Rebaja sobre la tarifa de los títulos que se pagan con la tarjeta Barik, según los acuerdos de la Diputación y la prensa citada.",
+  "datasets": [
+   "DFB:acuerdos-descuentos-barik-bizkaibus"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es un dato de ODB: fechas y porcentaje vienen de las fuentes de events.json. El periodo une varias prórrogas sin interrupción."
+ },
+ {
+  "id": "riders_2020",
+  "value": 16039334,
+  "unit": "viajes",
+  "label_es": "Viajes en Bizkaibus en 2020 (5 concesiones)",
+  "definition": "Suma de todas las columnas de título de los ficheros de viajeros de ODB, todas las líneas, 12 meses.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Cubre 5 de las 6 concesiones: falta Uribe-Kosta y Margen Izquierda-UPV. Un viaje es un registro de los ficheros por tipo de título (incluye billetes sencillos y menores de 6 años), no una persona distinta."
+ },
+ {
+  "id": "riders_2021",
+  "value": 19959240,
+  "unit": "viajes",
+  "label_es": "Viajes en Bizkaibus en 2021 (5 concesiones)",
+  "definition": "Suma de todas las columnas de título de los ficheros de viajeros de ODB, todas las líneas, 12 meses.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Cubre 5 de las 6 concesiones: falta Uribe-Kosta y Margen Izquierda-UPV. Un viaje es un registro de los ficheros por tipo de título (incluye billetes sencillos y menores de 6 años), no una persona distinta."
+ },
+ {
+  "id": "riders_2022",
+  "value": 24114302,
+  "unit": "viajes",
+  "label_es": "Viajes en Bizkaibus en 2022 (5 concesiones)",
+  "definition": "Suma de todas las columnas de título de los ficheros de viajeros de ODB, todas las líneas, 12 meses.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Cubre 5 de las 6 concesiones: falta Uribe-Kosta y Margen Izquierda-UPV. Un viaje es un registro de los ficheros por tipo de título (incluye billetes sencillos y menores de 6 años), no una persona distinta."
+ },
+ {
+  "id": "riders_2023",
+  "value": 26978982,
+  "unit": "viajes",
+  "label_es": "Viajes en Bizkaibus en 2023 (5 concesiones)",
+  "definition": "Suma de todas las columnas de título de los ficheros de viajeros de ODB, todas las líneas, 12 meses.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Cubre 5 de las 6 concesiones: falta Uribe-Kosta y Margen Izquierda-UPV. Un viaje es un registro de los ficheros por tipo de título (incluye billetes sencillos y menores de 6 años), no una persona distinta."
+ },
+ {
+  "id": "riders_2024",
+  "value": 31210808,
+  "unit": "viajes",
+  "label_es": "Viajes en Bizkaibus en 2024 (5 concesiones)",
+  "definition": "Suma de todas las columnas de título de los ficheros de viajeros de ODB, todas las líneas, 12 meses.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Cubre 5 de las 6 concesiones: falta Uribe-Kosta y Margen Izquierda-UPV. Un viaje es un registro de los ficheros por tipo de título (incluye billetes sencillos y menores de 6 años), no una persona distinta."
+ },
+ {
+  "id": "riders_2025",
+  "value": 34092299,
+  "unit": "viajes",
+  "label_es": "Viajes en Bizkaibus en 2025 (5 concesiones)",
+  "definition": "Suma de todas las columnas de título de los ficheros de viajeros de ODB, todas las líneas, 12 meses.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Cubre 5 de las 6 concesiones: falta Uribe-Kosta y Margen Izquierda-UPV. Un viaje es un registro de los ficheros por tipo de título (incluye billetes sencillos y menores de 6 años), no una persona distinta."
+ },
+ {
+  "id": "riders_h1_2025",
+  "value": 16731442,
+  "unit": "viajes",
+  "label_es": "Viajes de enero a junio de 2025",
+  "definition": "Suma ene-jun 2025, 5 concesiones.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_h1_2026",
+  "value": 18246122,
+  "unit": "viajes",
+  "label_es": "Viajes de enero a junio de 2026",
+  "definition": "Suma ene-jun 2026, 5 concesiones.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Último semestre publicado (2026-T2). Los ficheros de 2026 ya no traen columna TOTAL: se suma cada título."
+ },
+ {
+  "id": "riders_h1_growth_2026_vs_2025_pct",
+  "value": 9.05,
+  "unit": "%",
+  "label_es": "Crecimiento de viajes ene-jun 2026 frente a ene-jun 2025",
+  "definition": "100 x (H1 2026 / H1 2025 - 1).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_growth_2022_2025_pct",
+  "value": 41.38,
+  "unit": "%",
+  "label_es": "Crecimiento de viajes 2022-2025",
+  "definition": "100 x (viajes 2025 / viajes 2022 - 1), 5 concesiones.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "2022 aún arrastra la pandemia; citar junto a la comparación con ene-feb 2020. El descuento del 50 % en Barik ya regía desde septiembre de 2022; lo nuevo de 2024 son los títulos Bidai."
+ },
+ {
+  "id": "riders_growth_2022_2023_pct",
+  "value": 11.88,
+  "unit": "%",
+  "label_es": "Crecimiento de viajes 2022-2023",
+  "definition": "100 x (viajes 2023 / viajes 2022 - 1), 5 concesiones.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_growth_2023_2024_pct",
+  "value": 15.69,
+  "unit": "%",
+  "label_es": "Crecimiento de viajes 2023-2024",
+  "definition": "100 x (viajes 2024 / viajes 2023 - 1), 5 concesiones.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_growth_2024_2025_pct",
+  "value": 9.23,
+  "unit": "%",
+  "label_es": "Crecimiento de viajes 2024-2025",
+  "definition": "100 x (viajes 2025 / viajes 2024 - 1), 5 concesiones.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_janfeb_2020",
+  "value": 4471494,
+  "unit": "viajes",
+  "label_es": "Viajes en enero y febrero de 2020 (antes de la pandemia)",
+  "definition": "Suma ene+feb 2020.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No hay datos de 2019 en ODB: es la única base prepandemia."
+ },
+ {
+  "id": "riders_janfeb_2026",
+  "value": 5695893,
+  "unit": "viajes",
+  "label_es": "Viajes en enero y febrero de 2026",
+  "definition": "Suma ene+feb 2026.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_janfeb_2026_vs_2020_pct",
+  "value": 27.38,
+  "unit": "%",
+  "label_es": "Viajes ene-feb 2026 frente a ene-feb 2020",
+  "definition": "100 x (ene+feb 2026 / ene+feb 2020 - 1).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_last_month",
+  "value": "2026-06",
+  "unit": "mes",
+  "label_es": "Último mes publicado de viajes",
+  "definition": "Mes más reciente de los ficheros de viajeros de ODB.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_resources",
+  "value": 20,
+  "unit": "recursos",
+  "label_es": "Recursos de viajeros usados",
+  "definition": "Recursos «Personas viajeras por tipo de título» del conjunto Bizkaibus (semestrales 2020-2022, trimestrales desde 2023).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "record_month_riders",
+  "value": 3309908,
+  "unit": "viajes",
+  "label_es": "Mes con más viajes: 2025-10",
+  "definition": "Máximo mensual de la serie 2020-01 a 2026-06.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Récord dentro de las 5 concesiones de ODB, no de todo Bizkaibus."
+ },
+ {
+  "id": "record_month",
+  "value": "2025-10",
+  "unit": "mes",
+  "label_es": "Mes récord de viajes",
+  "definition": "Mes del máximo mensual.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "lowest_month_riders",
+  "value": 201981,
+  "unit": "viajes",
+  "label_es": "Mes con menos viajes: 2020-04",
+  "definition": "Mínimo mensual de la serie (confinamiento).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "lowest_month",
+  "value": "2020-04",
+  "unit": "mes",
+  "label_es": "Mes con menos viajes",
+  "definition": "Mes del mínimo mensual.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "lines_in_riders_files_2025",
+  "value": 95,
+  "unit": "líneas",
+  "label_es": "Líneas en los ficheros de viajeros de 2025",
+  "definition": "Códigos de línea distintos en 2025.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Incluye A3521, que figura con 0 viajes de 2021 a 2025."
+ },
+ {
+  "id": "lines_with_riders_2025",
+  "value": 94,
+  "unit": "líneas",
+  "label_es": "Líneas con viajeros en 2025",
+  "definition": "Líneas con más de 0 viajes en 2025 en ODB.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "bidai_first_month",
+  "value": "2024-01",
+  "unit": "mes",
+  "label_es": "Primer mes con viajes Bidai 50 / 70 / Oro",
+  "definition": "Primer mes con B50, B70 o BORO > 0.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "bidai_riders_2024",
+  "value": 1922593,
+  "unit": "viajes",
+  "label_es": "Viajes con Bidai 50 / 70 / Oro en 2024",
+  "definition": "Suma de B50, B70, BORO y sus variantes de familia numerosa (F20, F50).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "bidai_riders_2025",
+  "value": 3195325,
+  "unit": "viajes",
+  "label_es": "Viajes con Bidai 50 / 70 / Oro en 2025",
+  "definition": "Suma de B50, B70, BORO y sus variantes de familia numerosa (F20, F50).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "creditrans_share_2023_pct",
+  "value": 67.87,
+  "unit": "%",
+  "label_es": "Peso del monedero Creditrans (Barik) en 2023",
+  "definition": "Viajes Creditrans (+F20, F50) / todos los viajes del año.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "creditrans_share_2025_pct",
+  "value": 60.5,
+  "unit": "%",
+  "label_es": "Peso del monedero Creditrans (Barik) en 2025",
+  "definition": "Viajes Creditrans (+F20, F50) / todos los viajes del año.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "bidai_share_2025_pct",
+  "value": 9.37,
+  "unit": "%",
+  "label_es": "Peso de Bidai 50 / 70 / Oro en 2025",
+  "definition": "Viajes Bidai / todos los viajes de 2025.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "trips_programmed_2021",
+  "value": 1302571,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas en 2021 (con refuerzos)",
+  "definition": "Suma de días x (idas + vueltas al día) de los ficheros Expediciones y Refuerzos planificados del año, todas las líneas (6 concesiones).",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Horario publicado en septiembre de 2021: no recoge cambios hechos durante el año. Para el servicio realizado, usar los km de la memoria."
+ },
+ {
+  "id": "trips_programmed_2022",
+  "value": 1310150,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas en 2022 (con refuerzos)",
+  "definition": "Suma de días x (idas + vueltas al día) de los ficheros Expediciones y Refuerzos planificados del año, todas las líneas (6 concesiones).",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Horario publicado en enero: no recoge cambios hechos durante el año. Para el servicio realizado, usar los km de la memoria."
+ },
+ {
+  "id": "trips_programmed_2023",
+  "value": 1319049,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas en 2023 (con refuerzos)",
+  "definition": "Suma de días x (idas + vueltas al día) de los ficheros Expediciones y Refuerzos planificados del año, todas las líneas (6 concesiones).",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Horario publicado en enero: no recoge cambios hechos durante el año. Para el servicio realizado, usar los km de la memoria."
+ },
+ {
+  "id": "trips_programmed_2024",
+  "value": 1327650,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas en 2024 (con refuerzos)",
+  "definition": "Suma de días x (idas + vueltas al día) de los ficheros Expediciones y Refuerzos planificados del año, todas las líneas (6 concesiones).",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Horario publicado en enero: no recoge cambios hechos durante el año. Para el servicio realizado, usar los km de la memoria."
+ },
+ {
+  "id": "trips_programmed_2025",
+  "value": 1328218,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas en 2025 (con refuerzos)",
+  "definition": "Suma de días x (idas + vueltas al día) de los ficheros Expediciones y Refuerzos planificados del año, todas las líneas (6 concesiones).",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Horario publicado en enero: no recoge cambios hechos durante el año. Para el servicio realizado, usar los km de la memoria."
+ },
+ {
+  "id": "trips_programmed_2026",
+  "value": 1366654,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas en 2026 (con refuerzos)",
+  "definition": "Suma de días x (idas + vueltas al día) de los ficheros Expediciones y Refuerzos planificados del año, todas las líneas (6 concesiones).",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Horario publicado en enero: no recoge cambios hechos durante el año. Para el servicio realizado, usar los km de la memoria."
+ },
+ {
+  "id": "trips_growth_2022_2025_pct",
+  "value": 1.38,
+  "unit": "%",
+  "label_es": "Crecimiento de las expediciones programadas 2022-2025",
+  "definition": "100 x (expediciones 2025 / 2022 - 1), todas las líneas.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "trips_growth_2025_2026_pct",
+  "value": 2.89,
+  "unit": "%",
+  "label_es": "Crecimiento de las expediciones programadas 2025-2026",
+  "definition": "100 x (expediciones 2026 / 2025 - 1), todas las líneas.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "lines_full_year_timetable_2025",
+  "value": 56,
+  "unit": "líneas",
+  "label_es": "Líneas con horario todos los días del año (2025)",
+  "definition": "Líneas cuyos días de temporada x tipo de día suman 365.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "trips_matched_2021",
+  "value": 1158253,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas 2021 en líneas con viajeros en ODB",
+  "definition": "Expediciones + refuerzos programados de las líneas que tienen viajeros en ODB ese año.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos",
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_per_trip_matched_2021",
+  "value": 17.23,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en 2021",
+  "definition": "Viajes ODB / expediciones programadas de las mismas líneas (sin la concesión Uribe-Kosta, que no publica viajeros).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación: no hay capacidad, hora punta ni datos por parada. El denominador es programado, no realizado."
+ },
+ {
+  "id": "trips_matched_2022",
+  "value": 1165902,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas 2022 en líneas con viajeros en ODB",
+  "definition": "Expediciones + refuerzos programados de las líneas que tienen viajeros en ODB ese año.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos",
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_per_trip_matched_2022",
+  "value": 20.68,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en 2022",
+  "definition": "Viajes ODB / expediciones programadas de las mismas líneas (sin la concesión Uribe-Kosta, que no publica viajeros).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación: no hay capacidad, hora punta ni datos por parada. El denominador es programado, no realizado."
+ },
+ {
+  "id": "trips_matched_2023",
+  "value": 1173492,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas 2023 en líneas con viajeros en ODB",
+  "definition": "Expediciones + refuerzos programados de las líneas que tienen viajeros en ODB ese año.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos",
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_per_trip_matched_2023",
+  "value": 22.99,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en 2023",
+  "definition": "Viajes ODB / expediciones programadas de las mismas líneas (sin la concesión Uribe-Kosta, que no publica viajeros).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación: no hay capacidad, hora punta ni datos por parada. El denominador es programado, no realizado."
+ },
+ {
+  "id": "trips_matched_2024",
+  "value": 1181191,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas 2024 en líneas con viajeros en ODB",
+  "definition": "Expediciones + refuerzos programados de las líneas que tienen viajeros en ODB ese año.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos",
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_per_trip_matched_2024",
+  "value": 26.42,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en 2024",
+  "definition": "Viajes ODB / expediciones programadas de las mismas líneas (sin la concesión Uribe-Kosta, que no publica viajeros).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación: no hay capacidad, hora punta ni datos por parada. El denominador es programado, no realizado."
+ },
+ {
+  "id": "trips_matched_2025",
+  "value": 1182192,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas 2025 en líneas con viajeros en ODB",
+  "definition": "Expediciones + refuerzos programados de las líneas que tienen viajeros en ODB ese año.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos",
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "riders_per_trip_matched_2025",
+  "value": 28.84,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en 2025",
+  "definition": "Viajes ODB / expediciones programadas de las mismas líneas (sin la concesión Uribe-Kosta, que no publica viajeros).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación: no hay capacidad, hora punta ni datos por parada. El denominador es programado, no realizado."
+ },
+ {
+  "id": "lines_without_odb_riders_2025",
+  "value": 11,
+  "unit": "líneas",
+  "label_es": "Líneas con expediciones pero sin viajeros en ODB (2025)",
+  "definition": "Líneas del fichero de expediciones ausentes de los ficheros de viajeros.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos",
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Son exactamente las 11 líneas de la concesión Uribe-Kosta y Margen Izquierda-UPV."
+ },
+ {
+  "id": "trips_lines_without_odb_riders_2025",
+  "value": 146026,
+  "unit": "expediciones",
+  "label_es": "Expediciones programadas 2025 de las líneas sin viajeros en ODB",
+  "definition": "Expediciones de las líneas excluidas del cociente.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "trips_matched_growth_2022_2025_pct",
+  "value": 1.4,
+  "unit": "%",
+  "label_es": "Crecimiento de expediciones programadas 2022-2025 en líneas con viajeros",
+  "definition": "Mismo perímetro que los viajes de ODB.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos",
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_riders_2023",
+  "value": 29900238,
+  "unit": "viajeros",
+  "label_es": "Viajeros de Bizkaibus en 2023, total oficial (6 concesiones)",
+  "definition": "Tabla 'Comparativa viajes y kilómetros' de la Memoria Servicio Bizkaibus.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_km_2023",
+  "value": 27697312.47,
+  "unit": "km",
+  "label_es": "Kilómetros recorridos por Bizkaibus en 2023",
+  "definition": "Tabla 'Comparativa viajes y kilómetros' de la Memoria Servicio Bizkaibus (km recorridos).",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Es la mejor medida de servicio realizado que tenemos; solo 2023-2025."
+ },
+ {
+  "id": "coverage_odb_vs_official_2023_pct",
+  "value": 90.23,
+  "unit": "%",
+  "label_es": "Parte de los viajeros oficiales de 2023 que publica ODB",
+  "definition": "Viajes ODB / total oficial de la memoria.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2024"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "ODB no publica la concesión Uribe-Kosta y Margen Izquierda-UPV."
+ },
+ {
+  "id": "official_riders_2024",
+  "value": 34477878,
+  "unit": "viajeros",
+  "label_es": "Viajeros de Bizkaibus en 2024, total oficial (6 concesiones)",
+  "definition": "Tabla 'Comparativa viajes y kilómetros' de la Memoria Servicio Bizkaibus.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_km_2024",
+  "value": 28401775.79,
+  "unit": "km",
+  "label_es": "Kilómetros recorridos por Bizkaibus en 2024",
+  "definition": "Tabla 'Comparativa viajes y kilómetros' de la Memoria Servicio Bizkaibus (km recorridos).",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Es la mejor medida de servicio realizado que tenemos; solo 2023-2025."
+ },
+ {
+  "id": "coverage_odb_vs_official_2024_pct",
+  "value": 90.52,
+  "unit": "%",
+  "label_es": "Parte de los viajeros oficiales de 2024 que publica ODB",
+  "definition": "Viajes ODB / total oficial de la memoria.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "ODB no publica la concesión Uribe-Kosta y Margen Izquierda-UPV."
+ },
+ {
+  "id": "official_riders_2025",
+  "value": 37468893,
+  "unit": "viajeros",
+  "label_es": "Viajeros de Bizkaibus en 2025, total oficial (6 concesiones)",
+  "definition": "Tabla 'Comparativa viajes y kilómetros' de la Memoria Servicio Bizkaibus.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_km_2025",
+  "value": 28922325.93,
+  "unit": "km",
+  "label_es": "Kilómetros recorridos por Bizkaibus en 2025",
+  "definition": "Tabla 'Comparativa viajes y kilómetros' de la Memoria Servicio Bizkaibus (km recorridos).",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Es la mejor medida de servicio realizado que tenemos; solo 2023-2025."
+ },
+ {
+  "id": "coverage_odb_vs_official_2025_pct",
+  "value": 90.99,
+  "unit": "%",
+  "label_es": "Parte de los viajeros oficiales de 2025 que publica ODB",
+  "definition": "Viajes ODB / total oficial de la memoria.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "ODB no publica la concesión Uribe-Kosta y Margen Izquierda-UPV."
+ },
+ {
+  "id": "max_abs_gap_odb_vs_official_2023_2025",
+  "value": 13579,
+  "unit": "viajes",
+  "label_es": "Mayor diferencia anual entre ODB y la memoria sin la concesión que falta (2023-2025)",
+  "definition": "Máximo de |viajes ODB - (total oficial - Uribe-Kosta y Margen Izquierda-UPV)| en 2023, 2024 y 2025.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "max_gap_odb_vs_official_2023_2025_pct",
+  "value": 0.039,
+  "unit": "%",
+  "label_es": "Mayor diferencia anual entre ODB y la memoria, en % del total oficial (2023-2025)",
+  "definition": "Máximo de |viajes ODB - (total oficial - Uribe)| / total oficial, en %.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_riders_uribe_2025",
+  "value": 3375868,
+  "unit": "viajeros",
+  "label_es": "Viajeros 2025 de la concesión Uribe-Kosta y Margen Izquierda-UPV",
+  "definition": "Tabla comparativa de la memoria 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Esta concesión no está en los ficheros de viajeros de ODB."
+ },
+ {
+  "id": "official_riders_growth_2024_2025_pct",
+  "value": 8.68,
+  "unit": "%",
+  "label_es": "Crecimiento oficial de viajeros 2024-2025 (6 concesiones)",
+  "definition": "Memoria 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_riders_growth_2023_2025_pct",
+  "value": 25.31,
+  "unit": "%",
+  "label_es": "Crecimiento oficial de viajeros 2023-2025 (6 concesiones)",
+  "definition": "100 x (viajeros 2025 / viajeros 2023 - 1), memorias 2024 y 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Mismo perímetro y periodo que los km recorridos 2023-2025."
+ },
+ {
+  "id": "official_km_growth_2023_2024_pct",
+  "value": 2.54,
+  "unit": "%",
+  "label_es": "Crecimiento de los km recorridos 2023-2024",
+  "definition": "100 x (km b / km a - 1), memorias 2024 y 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_km_growth_2024_2025_pct",
+  "value": 1.83,
+  "unit": "%",
+  "label_es": "Crecimiento de los km recorridos 2024-2025",
+  "definition": "100 x (km b / km a - 1), memorias 2024 y 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "official_km_growth_2023_2025_pct",
+  "value": 4.42,
+  "unit": "%",
+  "label_es": "Crecimiento de los km recorridos 2023-2025",
+  "definition": "100 x (km b / km a - 1), memorias 2024 y 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "concessions_total",
+  "value": 6,
+  "unit": "concesiones",
+  "label_es": "Concesiones de Bizkaibus",
+  "definition": "Concesiones listadas en la memoria 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "concessions_in_odb_riders",
+  "value": 5,
+  "unit": "concesiones",
+  "label_es": "Concesiones con viajeros publicados en ODB",
+  "definition": "Todas menos Uribe-Kosta y Margen Izquierda-UPV (comprobado línea a línea).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "memoria_vs_odb_max_abs_diff_2024",
+  "value": 15545,
+  "unit": "viajes",
+  "label_es": "Mayor diferencia por línea entre ODB y la memoria 2024",
+  "definition": "Máximo |viajes ODB - viajes memoria| por línea.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2024"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "2025 coincide en todas las líneas. En 2024 la mayor diferencia es la línea A3932"
+ },
+ {
+  "id": "memoria_vs_odb_max_abs_diff_2025",
+  "value": 0,
+  "unit": "viajes",
+  "label_es": "Mayor diferencia por línea entre ODB y la memoria 2025",
+  "definition": "Máximo |viajes ODB - viajes memoria| por línea.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "fleet_2024_01_01",
+  "value": 338,
+  "unit": "autobuses",
+  "label_es": "Autobuses de la flota Bizkaibus a 01/01/2024",
+  "definition": "Memoria Servicio Bizkaibus, apartado Flota.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Toda la flota (6 concesiones)."
+ },
+ {
+  "id": "fleet_2024_12_31",
+  "value": 346,
+  "unit": "autobuses",
+  "label_es": "Autobuses de la flota Bizkaibus a 31/12/2024",
+  "definition": "Memoria Servicio Bizkaibus, apartado Flota.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Toda la flota (6 concesiones)."
+ },
+ {
+  "id": "fleet_2025_12_31",
+  "value": 369,
+  "unit": "autobuses",
+  "label_es": "Autobuses de la flota Bizkaibus a 31/12/2025",
+  "definition": "Memoria Servicio Bizkaibus, apartado Flota.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Toda la flota (6 concesiones)."
+ },
+ {
+  "id": "fleet_growth_2024_2025_pct",
+  "value": 9.17,
+  "unit": "%",
+  "label_es": "Crecimiento de la flota 1 ene 2024 - 31 dic 2025",
+  "definition": "100 x (369 / 338 - 1).",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "lines_compared_2022_2025",
+  "value": 94,
+  "unit": "líneas",
+  "label_es": "Líneas con viajes y expediciones en 2022 y 2025",
+  "definition": "Líneas con viajeros en ODB y crecimiento de viajes y de expediciones programadas 2022-2025 definidos.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "lines_trips_change_within_1pct",
+  "value": 66,
+  "unit": "líneas",
+  "label_es": "Líneas cuyas expediciones programadas cambiaron menos de un 1 % (2022-2025)",
+  "definition": "|crecimiento de expediciones 2022-2025| < 1 %, mismas líneas.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Un cambio de pocas décimas suele venir del calendario (un día laborable más o menos)."
+ },
+ {
+  "id": "lines_ranked_rpt_2025",
+  "value": 94,
+  "unit": "líneas",
+  "label_es": "Líneas con viajes por expedición en 2025",
+  "definition": "Líneas con viajeros en ODB y expediciones programadas en 2025.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a31_lines",
+  "value": 9,
+  "unit": "líneas",
+  "label_es": "Líneas del grupo A31 con viajeros (2025)",
+  "definition": "Códigos que empiezan por A31.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Llamarlas «líneas A31 (Barakaldo-Sestao-Santurtzi)», nunca «Margen Izquierda»."
+ },
+ {
+  "id": "a31_riders_2022",
+  "value": 4707197,
+  "unit": "viajes",
+  "label_es": "Viajes en las líneas A31 en 2022",
+  "definition": "Suma de las líneas A31.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a31_riders_per_trip_2022",
+  "value": 19.15,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en las líneas A31 (2022)",
+  "definition": "Viajes / expediciones programadas de las líneas A31.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación."
+ },
+ {
+  "id": "a31_riders_2025",
+  "value": 7608877,
+  "unit": "viajes",
+  "label_es": "Viajes en las líneas A31 en 2025",
+  "definition": "Suma de las líneas A31.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a31_riders_per_trip_2025",
+  "value": 30.98,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en las líneas A31 (2025)",
+  "definition": "Viajes / expediciones programadas de las líneas A31.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación."
+ },
+ {
+  "id": "a31_riders_growth_2022_2025_pct",
+  "value": 61.64,
+  "unit": "%",
+  "label_es": "Crecimiento de viajes 2022-2025 en las líneas A31",
+  "definition": "Mismo conjunto de líneas con viajeros.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a31_trips_growth_2022_2025_pct",
+  "value": -0.09,
+  "unit": "%",
+  "label_es": "Crecimiento de expediciones programadas 2022-2025 en las líneas A31",
+  "definition": "Expediciones + refuerzos.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a31_km_growth_2024_2025_pct",
+  "value": 0.64,
+  "unit": "%",
+  "label_es": "Crecimiento de km recorridos 2024-2025 en las líneas A31",
+  "definition": "Km por línea de las memorias 2024 y 2025.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a31_municipios",
+  "value": "BARAKALDO; BILBAO; SESTAO; PORTUGALETE; SANTURTZI; VALLE DE TRAPAGA-TRAPAGARAN",
+  "unit": "municipios",
+  "label_es": "Municipios con paradas de las líneas A31",
+  "definition": "Municipios de las paradas cuyas rutas tienen código A31xx, de más a menos paradas.",
+  "datasets": [
+   "ODB:informacion-geografica-de-rutas-y-paradas-de-bizkaibus"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Capa de paradas actual (2026); no es la residencia de quien viaja."
+ },
+ {
+  "id": "a3136_riders_2022",
+  "value": 991313,
+  "unit": "viajes",
+  "label_es": "Viajes en la línea A3136 en 2022",
+  "definition": "Bilbao-Barakaldo-Santurtzi.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a3136_riders_2025",
+  "value": 1736727,
+  "unit": "viajes",
+  "label_es": "Viajes en la línea A3136 en 2025",
+  "definition": "Bilbao-Barakaldo-Santurtzi.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a3136_riders_growth_2022_2025_pct",
+  "value": 75.19,
+  "unit": "%",
+  "label_es": "Crecimiento de viajes A3136 2022-2025",
+  "definition": "100 x (viajes 2025 / viajes 2022 - 1), línea A3136 (Bilbao-Barakaldo-Santurtzi).",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a3136_trips_growth_2022_2025_pct",
+  "value": 0.0,
+  "unit": "%",
+  "label_es": "Crecimiento de expediciones programadas A3136 2022-2025",
+  "definition": "100 x (expediciones + refuerzos programados 2025 / 2022 - 1), línea A3136.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "a3136_riders_per_trip_2025",
+  "value": 58.58,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición programada en la A3136 (2025)",
+  "definition": "Viajes 2025 / expediciones + refuerzos programados 2025, línea A3136.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación."
+ },
+ {
+  "id": "a3136_km_growth_2024_2025_pct",
+  "value": 0.06,
+  "unit": "%",
+  "label_es": "Crecimiento de km recorridos A3136 2024-2025",
+  "definition": "100 x (km 2025 / km 2024 - 1), tablas de km por línea de las memorias.",
+  "datasets": [
+   "DFB:memoria-bizkaibus-2024",
+   "DFB:memoria-bizkaibus-2025"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "top_riders_per_trip_line_2025",
+  "value": "A3915",
+  "unit": "línea",
+  "label_es": "Línea con más viajes por expedición programada en 2025",
+  "definition": "Máximo de riders_per_trip_2025 entre líneas con viajeros.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "top_riders_per_trip_value_2025",
+  "value": 64.93,
+  "unit": "viajes por expedición",
+  "label_es": "Viajes por expedición en A3915 (2025)",
+  "definition": "Viajes 2025 / expediciones + refuerzos programados 2025 de esa línea.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo",
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "No es ocupación."
+ },
+ {
+  "id": "big_lines_count",
+  "value": 41,
+  "unit": "líneas",
+  "label_es": "Líneas con 200.000 viajes o más en 2022",
+  "definition": "Líneas con viajeros en ODB y al menos 200.000 viajes en 2022.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "big_lines_median_riders_growth_2022_2025_pct",
+  "value": 39.01,
+  "unit": "%",
+  "label_es": "Mediana del crecimiento de viajes 2022-2025 en las líneas grandes",
+  "definition": "Líneas con >= 200.000 viajes en 2022.",
+  "datasets": [
+   "ODB:bizkaibus#personas-viajeras-por-tipo-de-titulo"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "big_lines_median_trips_growth_2022_2025_pct",
+  "value": 0.0,
+  "unit": "%",
+  "label_es": "Mediana del crecimiento de expediciones programadas 2022-2025 en las líneas grandes",
+  "definition": "Mismas líneas.",
+  "datasets": [
+   "ODB:bizkaibus-expediciones-refuerzos#programadas+refuerzos"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "stops_count",
+  "value": 2378,
+  "unit": "paradas",
+  "label_es": "Paradas de Bizkaibus en la capa geográfica",
+  "definition": "Elementos de la capa Paradas.",
+  "datasets": [
+   "ODB:informacion-geografica-de-rutas-y-paradas-de-bizkaibus"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "irpf_base_per_return_2023_sestao",
+  "value": 20389.0,
+  "unit": "€ por declaración",
+  "label_es": "Base liquidable media por declaración en Sestao (IRPF 2023)",
+  "definition": "BASE_LIQUIDABLE / NUMERO_DECLARACIONES, tabla AV111.",
+  "datasets": [
+   "ODB:memoria-anual-hacienda-foral-irpf#AV111-2023"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Compara municipios, no a quienes viajan en una línea."
+ },
+ {
+  "id": "irpf_base_per_return_2023_getxo",
+  "value": 42814.0,
+  "unit": "€ por declaración",
+  "label_es": "Base liquidable media por declaración en Getxo (IRPF 2023)",
+  "definition": "BASE_LIQUIDABLE / NUMERO_DECLARACIONES, tabla AV111.",
+  "datasets": [
+   "ODB:memoria-anual-hacienda-foral-irpf#AV111-2023"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": "Compara municipios, no a quienes viajan en una línea."
+ },
+ {
+  "id": "irpf_base_per_return_2023_bizkaia",
+  "value": 28458.0,
+  "unit": "€ por declaración",
+  "label_es": "Base liquidable media por declaración en Bizkaia (IRPF 2023)",
+  "definition": "Suma de BASE_LIQUIDABLE / suma de declaraciones, todas las filas de AV111 incluida OTROS.",
+  "datasets": [
+   "ODB:memoria-anual-hacienda-foral-irpf#AV111-2023"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ },
+ {
+  "id": "irpf_getxo_vs_sestao_ratio_2023",
+  "value": 2.1,
+  "unit": "veces",
+  "label_es": "Base media por declaración de Getxo frente a Sestao (2023)",
+  "definition": "Getxo / Sestao.",
+  "datasets": [
+   "ODB:memoria-anual-hacienda-foral-irpf#AV111-2023"
+  ],
+  "script": "pipeline/bus/build.py",
+  "caveat": ""
+ }
+]

@@ -1,0 +1,6 @@
+ejercicio,rows_raw,exact_duplicate_rows,records_dedup,dairy_cattle_rows_raw,dairy_cattle_records,dairy_cattle_heads,dairy_cattle_heads_raw,beef_cattle_rows_raw,beef_cattle_records,beef_cattle_heads,beef_cattle_heads_raw,all_cattle_rows_raw,all_cattle_records,all_cattle_heads,all_cattle_heads_raw,dairy_sheep_rows_raw,dairy_sheep_records,dairy_sheep_heads,dairy_sheep_heads_raw,meat_sheep_rows_raw,meat_sheep_records,meat_sheep_heads,meat_sheep_heads_raw,dairy_cattle_records_karrantza,dairy_cattle_heads_karrantza,dairy_cattle_municipios,dairy_cattle_median_heads,dairy_cattle_records_censo0,dairy_cattle_records_alt_key_with_parcel
+2021,10558,1826,6505,85,78,7439,7932,2097,1265,25915,30496,2258,1416,36405,41480,38,38,9253,9253,3195,1786,35183,45779,52,5453,21,63.0,3,79
+2022,10518,1580,6520,85,80,7634,7955,2022,1247,24849,29502,2180,1397,35607,40582,37,37,9081,9081,3189,1777,34625,45199,54,5651,21,62.5,3,81
+2023,10207,875,6336,79,70,7162,7654,1898,1213,24656,28894,2047,1352,34689,39419,31,30,7506,7588,3154,1741,33762,43493,47,5239,19,70.0,0,78
+2024,10215,425,6340,69,66,6481,6759,1848,1183,24892,28942,1985,1316,34606,38999,27,27,6994,6994,3149,1732,34024,44469,47,5030,15,69.0,0,68
+2025,10990,277,6716,69,66,6317,6513,1798,1199,25127,28974,1935,1331,34687,38796,27,27,7088,7088,3208,1746,33379,43830,47,4914,15,71.0,2,68

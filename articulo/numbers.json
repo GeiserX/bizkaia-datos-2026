@@ -1,0 +1,589 @@
+[
+ {
+  "id": "art.dairy_cattle_records.change_2023_2025_pct",
+  "value": -5.7,
+  "unit": "%",
+  "label_es": "Variación de registros de vacuno de leche del registro, ejercicio 2023 a 2025",
+  "definition": "(2025 − 2023) / 2023 × 100, un decimal. Sale de: rural.dairy_cattle_records.2023, rural.dairy_cattle_records.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads.change_2023_2025_pct",
+  "value": -11.8,
+  "unit": "%",
+  "label_es": "Variación de cabezas de vacuno de leche del registro, ejercicio 2023 a 2025",
+  "definition": "(2025 − 2023) / 2023 × 100, un decimal. Sale de: rural.dairy_cattle_heads.2023, rural.dairy_cattle_heads.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.ext.gv_milk_total.change_2023_2025_pct",
+  "value": -11.0,
+  "unit": "%",
+  "label_es": "Variación de la leche de vaca producida en Bizkaia (Gobierno Vasco), 2023 a 2025",
+  "definition": "(2025 − 2023) / 2023 × 100, un decimal. Fuente externa (complemento). Sale de: rural.ext.gv_milk_total_thousand_l.2023, rural.ext.gv_milk_total_thousand_l.2025.",
+  "datasets": [
+   "EXTERNO: Gobierno Vasco, Dpto. de Alimentación, Desarrollo Rural, Agricultura y Pesca, «Producción y destino de la leche de ganado bovino de la C.A. de Euskadi» (miles de litros), https://www.osakidetza.euskadi.eus/estadistica/produccion-y-destino-de-la-leche-de-ganado-bovino-de-la-c-a-de-euskadi/webosk00-sercon/es/ (ficheros https://www.nasdap.net/estadisticas/datos/Bov_producleche_23.csv)",
+   "EXTERNO: Gobierno Vasco, Dpto. de Alimentación, Desarrollo Rural, Agricultura y Pesca, «Producción y destino de la leche de ganado bovino de la C.A. de Euskadi» (miles de litros), https://www.osakidetza.euskadi.eus/estadistica/produccion-y-destino-de-la-leche-de-ganado-bovino-de-la-c-a-de-euskadi/webosk00-sercon/es/ (ficheros https://www.nasdap.net/estadisticas/datos/Bov_producleche_25.csv)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.beef_cattle_records.lost_2021_2025",
+  "value": 66,
+  "unit": "registros",
+  "label_es": "Registros de vacuno de carne perdidos entre 2021 y 2025",
+  "definition": "Registros 2021 − registros 2025 (saldo neto). Sale de: rural.beef_cattle_records.2021, rural.beef_cattle_records.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records.lost_2021_2025",
+  "value": 12,
+  "unit": "registros",
+  "label_es": "Registros de vacuno de leche perdidos entre 2021 y 2025",
+  "definition": "Registros 2021 − registros 2025 (saldo neto). Sale de: rural.dairy_cattle_records.2021, rural.dairy_cattle_records.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records_outside_karrantza.2025",
+  "value": 19,
+  "unit": "registros",
+  "label_es": "Explotaciones de vacuno de leche fuera de Karrantza, ejercicio 2025",
+  "definition": "Total − Karrantza. Sale de: rural.dairy_cattle_records.2025, rural.karrantza_dairy_records.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads_outside_karrantza.2025",
+  "value": 1403,
+  "unit": "cabezas",
+  "label_es": "Cabezas en explotaciones de leche fuera de Karrantza, ejercicio 2025",
+  "definition": "Total − Karrantza. Sale de: rural.dairy_cattle_heads.2025, rural.karrantza_dairy_heads.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads_outside_karrantza_share.2025",
+  "value": 22.2,
+  "unit": "%",
+  "label_es": "Peso de las cabezas de leche fuera de Karrantza, ejercicio 2025",
+  "definition": "100 − peso de Karrantza. Sale de: rural.karrantza_share_heads.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_sheep_records.lost_2022_2023",
+  "value": 7,
+  "unit": "registros",
+  "label_es": "Registros de ovino de leche perdidos del ejercicio 2022 al 2023",
+  "definition": "2022 − 2023. Sale de: rural.dairy_sheep_records.2022, rural.dairy_sheep_records.2023.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_sheep_records.lost_2021_2025",
+  "value": 11,
+  "unit": "registros",
+  "label_es": "Registros de ovino de leche perdidos entre 2021 y 2025",
+  "definition": "2021 − 2025. Sale de: rural.dairy_sheep_records.2021, rural.dairy_sheep_records.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.births.cohort2023_fate_2025.below_threshold",
+  "value": 13,
+  "unit": "explotaciones REGA",
+  "label_es": "Explotaciones lecheras de 2023 (10 o más terneros Frisona) que en 2025 quedan por debajo del umbral",
+  "definition": "Suma de fewer_frisona, calves_no_frisona y no_calves. Sale de: rural.births.cohort2023_fate_2025.fewer_frisona, rural.births.cohort2023_fate_2025.calves_no_frisona, rural.births.cohort2023_fate_2025.no_calves.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.births.cohort2023_fate_2025.still_calving",
+  "value": 9,
+  "unit": "explotaciones REGA",
+  "label_es": "…de ellas, explotaciones que siguen registrando nacimientos de bovino en 2025",
+  "definition": "fewer_frisona + calves_no_frisona. Sale de: rural.births.cohort2023_fate_2025.fewer_frisona, rural.births.cohort2023_fate_2025.calves_no_frisona.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.births.frisona_karrantza_share.2025",
+  "value": 78.2,
+  "unit": "%",
+  "label_es": "Peso de Karrantza en los terneros Frisona nacidos en Bizkaia, 2025",
+  "definition": "Karrantza / total × 100. Sale de: rural.births.frisona_karrantza.2025, rural.births.frisona_calves.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.births.dairy_proxy_threshold",
+  "value": 10,
+  "unit": "terneros Frisona",
+  "label_es": "Umbral del indicador lechero: 10 o más terneros Frisona nacidos en el año en una explotación REGA",
+  "definition": "MIN_FRISONA de pipeline/rural/births.py, umbral de rural.births.dairy_proxy_farms. Sale de: rural.births.dairy_proxy_farms.2023.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records.drop_2022_2023",
+  "value": 10,
+  "unit": "registros",
+  "label_es": "Registros de vacuno de leche menos del ejercicio 2022 al 2023 (el fichero del cambio de registro)",
+  "definition": "2022 − 2023. Sale de: rural.dairy_cattle_records.2022, rural.dairy_cattle_records.2023.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.births.frisona_calves.drop_2023_2025",
+  "value": 400,
+  "unit": "terneros",
+  "label_es": "Terneros Frisona menos en Bizkaia, 2025 frente a 2023",
+  "definition": "2023 − 2025. Sale de: rural.births.frisona_calves.2023, rural.births.frisona_calves.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.births.cohort2023_mestizo_share.change_pts",
+  "value": 4.2,
+  "unit": "puntos",
+  "label_es": "Subida de la cuota de terneros cruzados en las explotaciones lecheras de 2023, de 2023 a 2025",
+  "definition": "2025 − 2023. Sale de: rural.births.cohort2023_mestizo_share.2023, rural.births.cohort2023_mestizo_share.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.births.cohort2023_mestizo_extra_2025_approx",
+  "value": 140,
+  "unit": "terneros",
+  "label_es": "Orden de magnitud de los terneros cruzados de más en las explotaciones lecheras de 2023, en 2025",
+  "definition": "(cuota 2025 − cuota 2023) × terneros de esas explotaciones en 2025 (3403, births_summary.csv), = 143, redondeado a la decena. Sale de: rural.births.cohort2023_mestizo_share.2023, rural.births.cohort2023_mestizo_share.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
+   "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": "Aproximación: solo da el orden de magnitud."
+ },
+ {
+  "id": "art.transition_cattle_2023_2025.new_in_blank_parcel_municipio",
+  "value": 3,
+  "unit": "parcelas",
+  "label_es": "Altas de parcela lechera 2023→2025 (bovino) en municipios que en 2023 tenían filas de leche sin parcela",
+  "definition": "Claves (municipio, polígono, parcela) de leche en 2025 que no lo eran en 2023, cuyo municipio tenía en 2023 al menos una fila de leche de la misma especie sin parcela. Sale de: rural.transition_cattle_2023_2025.new.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": "Son, sobre todo, explotaciones que ya existían y a las que se rellenó la parcela después de 2023."
+ },
+ {
+  "id": "art.cattle_dairy_records_blank_parcel.2023",
+  "value": 5,
+  "unit": "registros",
+  "label_es": "Registros de vacuno de leche de 2023 con fila sin parcela (no emparejables)",
+  "definition": "Registros deduplicados con alguna fila de leche sin polígono o parcela.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.cattle_dairy_records_blank_parcel_left_dairy.2025",
+  "value": 2,
+  "unit": "registros",
+  "label_es": "…de ellos, registros de municipios sin ninguna explotación de leche en 2025 (destino desconocido): Bermeo, Ortuella",
+  "definition": "Registros sin parcela en 2023 cuyo municipio ya no tiene vacuno de leche en 2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": "No se pueden emparejar: no se sabe si salen del registro o se reetiquetan."
+ },
+ {
+  "id": "art.transition_cattle_2023_2025.lost_incl_blank_exits",
+  "value": 12,
+  "unit": "parcelas o registros",
+  "label_es": "Pérdidas de leche 2023→2025 si se suman las 2 salidas sin parcela",
+  "definition": "lost + registros sin parcela que dejan la leche. Sale de: rural.transition_cattle_2023_2025.lost.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": "Cota prudente: cuenta como salidas del registro las dos de destino desconocido."
+ },
+ {
+  "id": "art.transition_cattle_2023_2025.n_mixta",
+  "value": 1,
+  "unit": "parcelas",
+  "label_es": "Parcelas de leche 2023 reetiquetadas en 2025 como producción mixta",
+  "definition": "Clasificación de pipeline/rural/registry.py (relabel_class). Sale de: rural.transition_cattle_2023_2025.relabelled.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.transition_cattle_2023_2025.n_recria",
+  "value": 1,
+  "unit": "parcelas",
+  "label_es": "Parcelas de leche 2023 reetiquetadas en 2025 como recría de novillas",
+  "definition": "Clasificación de pipeline/rural/registry.py (relabel_class). Sale de: rural.transition_cattle_2023_2025.relabelled.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.transition_cattle_2023_2025.relabelled_mixta_heads",
+  "value": 445,
+  "unit": "cabezas",
+  "label_es": "Cabezas de leche (2023) de la parcela que pasa a producción mixta",
+  "definition": "Censo de leche 2023 de esa parcela. Sale de: rural.transition_cattle_2023_2025.relabelled_heads.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": "Una explotación mixta puede seguir ordeñando."
+ },
+ {
+  "id": "art.transition_sheep_2023_2025.new_in_blank_parcel_municipio",
+  "value": 7,
+  "unit": "parcelas",
+  "label_es": "Altas de parcela lechera 2023→2025 (ovino) en municipios que en 2023 tenían filas de leche sin parcela",
+  "definition": "Claves (municipio, polígono, parcela) de leche en 2025 que no lo eran en 2023, cuyo municipio tenía en 2023 al menos una fila de leche de la misma especie sin parcela. Sale de: rural.transition_sheep_2023_2025.new.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": "Son, sobre todo, explotaciones que ya existían y a las que se rellenó la parcela después de 2023."
+ },
+ {
+  "id": "art.dairy_cattle_municipios_outside_karrantza.2025",
+  "value": 14,
+  "unit": "municipios",
+  "label_es": "Municipios con vacuno de leche fuera de Karrantza, ejercicio 2025",
+  "definition": "Municipios con registros − 1. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records_muskiz.2025",
+  "value": 3,
+  "unit": "registros",
+  "label_es": "Explotaciones de vacuno de leche en Muskiz, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, records_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads_muskiz.2025",
+  "value": 195,
+  "unit": "cabezas",
+  "label_es": "Cabezas en explotaciones de leche en Muskiz, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, heads_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records_elorrio.2025",
+  "value": 2,
+  "unit": "registros",
+  "label_es": "Explotaciones de vacuno de leche en Elorrio, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, records_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads_elorrio.2025",
+  "value": 71,
+  "unit": "cabezas",
+  "label_es": "Cabezas en explotaciones de leche en Elorrio, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, heads_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records_errigoiti.2025",
+  "value": 2,
+  "unit": "registros",
+  "label_es": "Explotaciones de vacuno de leche en Errigoiti, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, records_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads_errigoiti.2025",
+  "value": 188,
+  "unit": "cabezas",
+  "label_es": "Cabezas en explotaciones de leche en Errigoiti, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, heads_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records_galdames.2025",
+  "value": 2,
+  "unit": "registros",
+  "label_es": "Explotaciones de vacuno de leche en Galdames, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, records_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads_galdames.2025",
+  "value": 234,
+  "unit": "cabezas",
+  "label_es": "Cabezas en explotaciones de leche en Galdames, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, heads_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_records_gatika.2025",
+  "value": 1,
+  "unit": "registros",
+  "label_es": "Explotaciones de vacuno de leche en Gatika, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, records_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_heads_gatika.2025",
+  "value": 245,
+  "unit": "cabezas",
+  "label_es": "Cabezas en explotaciones de leche en Gatika, ejercicio 2025",
+  "definition": "dairy_cattle_by_municipio.csv, heads_2025. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ },
+ {
+  "id": "art.dairy_cattle_municipios_with_one_record.2025",
+  "value": 10,
+  "unit": "municipios",
+  "label_es": "Municipios con un solo registro de vacuno de leche en 2025",
+  "definition": "Cuenta de municipios con records_2025 = 1. Sale de: rural.dairy_cattle_municipios.2025.",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 1eda651a-d84b-44c8-9feb-489ca987dde7)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 9fd9ee9d-3cbf-4cf8-af19-8211522b3dbc)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": ""
+ }
+]

@@ -1,0 +1,311 @@
+linea,cifra,tipo,ids,contexto
+3,78,cifra (etiquetada),rural.dairy_cattle_records.2021,"xplotaciones de vacuno de leche del registro foral bajan de 78 a 66, mientras el vacuno de carne pie"
+3,66,cifra (etiquetada),rural.dairy_cattle_records.2025,"o foral bajan de 78 a 66, mientras el vacuno de carne pierde mucho menos en proporción y el pasto de"
+3,2023,año,,"ntza. Y de las parcelas lecheras que se pueden seguir entre 2023 y 2025, la mayoría sigue con ganado"
+3,2025,año,,"de las parcelas lecheras que se pueden seguir entre 2023 y 2025, la mayoría sigue con ganado: lo qu"
+5,2026,año,,Investigación con datos de Open Data Bizkaia. Noviembre de 2026.*
+9,78,cifra (etiquetada),rural.dairy_cattle_records.2021,"ltzaintza-ustiategien erregistroan, esne-behien ustiategiak 78 ziren 2021eko ekitaldian, eta 66 dira"
+9,2021,año,,"ustiategiak 78 ziren 2021eko ekitaldian, eta 66 dira 2025ekoan (% 15,4 gutxiago). Haragitarako behi"
+9,66,cifra (etiquetada),rural.dairy_cattle_records.2025,".dairy_cattle_records.2021--> ziren 2021eko ekitaldian, eta 66 dira 2025ekoan (% 15,4 gutxiago). Har"
+9,2025,año,,"italdian, eta 66 dira 2025ekoan (% 15,4 gutxiago). Haragitarako behien erregistroak, berriz, % 5,2 b"
+9,"15,4",cifra,rural.dairy_cattle_records.change_2021_2025_pct,"66 dira 2025ekoan (% 15,4 gutxiago). Haragitarako behien erregistroak, berriz, % 5,2 baino ez dira"
+9,"5,2",cifra,rural.beef_cattle_records.change_2021_2025_pct,"15,4 gutxiago). Haragitarako behien erregistroak, berriz, % 5,2 baino ez dira jaitsi, eta deklaratut"
+9,2025,año,,"du behera egin. Geratzen den esnea haran bakar batean dago: 2025ean, 66 ustiategietatik 47 Karrantza"
+9,66,cifra (etiquetada),rural.dairy_cattle_records.2025,"egin. Geratzen den esnea haran bakar batean dago: 2025ean, 66 ustiategietatik 47 Karrantzan daude."
+9,47,cifra (etiquetada),rural.karrantza_dairy_records.2025,"n, 66 ustiategietatik 47 Karrantzan daude. 2023tik 2025era jarrai daitezkeen 10 esne-partzeletatik"
+9,2023,año,,Karrantzan daude. 2023tik 2025era jarrai daitezkeen 10 esne-partzeletatik 7k behi-azie
+9,2025,año,,l.karrantza_dairy_records.2025--> Karrantzan daude. 2023tik 2025era jarrai daitezkeen 10 esne-partze
+9,10,cifra (etiquetada),rural.transition_cattle_2023_2025.lost,2025--> Karrantzan daude. 2023tik 2025era jarrai daitezkeen 10 esne-partzeletatik 7k behi-aziendarek
+9,7,cifra (etiquetada),rural.transition_cattle_2023_2025.relabelled,"ural.transition_cattle_2023_2025.lost--> esne-partzeletatik 7k behi-aziendarekin jarraitzen dute, be"
+9,10,cifra (etiquetada),art.births.dairy_proxy_threshold,haragitarako. Jaiotzek ere jaitsiera berresten dute: urtean 10 txahal frisiar edo gehiago jaiotzen d
+9,63,cifra (etiquetada),rural.births.dairy_proxy_farms.2023,"ld--> txahal frisiar edo gehiago jaiotzen diren ustiategiak 63 ziren 2023an, eta 53, 2025ean. Kopuru"
+9,2023,año,,"iategiak 63 ziren 2023an, eta 53, 2025ean. Kopuru guztiak Open Data Bizkaiako datu irekietatik datoz"
+9,53,cifra (etiquetada),rural.births.dairy_proxy_farms.2025,"!--rural.births.dairy_proxy_farms.2023--> ziren 2023an, eta 53, 2025ean. Kopuru guztiak Open Data Bi"
+9,2025,año,,"n 2023an, eta 53, 2025ean. Kopuru guztiak Open Data Bizkaiako datu irekietatik datoz, eta metodoa ur"
+13,2025,año,,"Karrantza, en el extremo occidental de Bizkaia, nacieron en 2025 1.701 terneros de raza Frisona, la"
+13,1.701,cifra,rural.births.frisona_karrantza.2025,"ntza, en el extremo occidental de Bizkaia, nacieron en 2025 1.701 terneros de raza Frisona, la vaca"
+13,2.176,cifra,rural.births.frisona_calves.2025,"vaca lechera por excelencia. En todo el territorio nacieron 2.176. El 78,2 % de los terneros de lech"
+13,"78,2",cifra,art.births.frisona_karrantza_share.2025,"ra por excelencia. En todo el territorio nacieron 2.176. El 78,2 % de los terneros de leche vizcaíno"
+15,2021,año,,"otra cosa, o al menos algo más preciso. Entre el ejercicio 2021 y el 2025, el registro de explotaci"
+15,2025,año,,", o al menos algo más preciso. Entre el ejercicio 2021 y el 2025, el registro de explotaciones ganad"
+17,2021,año,,"En el ejercicio 2021 el registro contaba 78 explotaciones de vacuno de leche. En el de 2025 son 66,"
+17,78,cifra (etiquetada),rural.dairy_cattle_records.2021,"En el ejercicio 2021 el registro contaba 78 explotaciones de vacuno de leche. En el de 2025 son 66,"
+17,2025,año,,"_records.2021--> explotaciones de vacuno de leche. En el de 2025 son 66, un 15,4 % menos. Las cabeza"
+17,66,cifra (etiquetada),rural.dairy_cattle_records.2025,"2021--> explotaciones de vacuno de leche. En el de 2025 son 66, un 15,4 % menos. Las cabezas de gana"
+17,"15,4",cifra,rural.dairy_cattle_records.change_2021_2025_pct,"el de 2025 son 66, un 15,4 % menos. Las cabezas de ganado bovino en esas explotaciones pasan de 7.43"
+17,7.439,cifra,rural.dairy_cattle_heads.2021,"Las cabezas de ganado bovino en esas explotaciones pasan de 7.439 a 6.317 (−15,1 %). En número, el v"
+17,6.317,cifra,rural.dairy_cattle_heads.2025,"zas de ganado bovino en esas explotaciones pasan de 7.439 a 6.317 (−15,1 %). En número, el vacuno de"
+17,"15,1",cifra,rural.dairy_cattle_heads.change_2021_2025_pct,"anado bovino en esas explotaciones pasan de 7.439 a 6.317 (−15,1 %). En número, el vacuno de carne p"
+17,66,cifra (etiquetada),art.beef_cattle_records.lost_2021_2025,"mero, el vacuno de carne pierde más registros que la leche: 66 de 1.265, frente a 12 de 78. P"
+17,1.265,cifra,rural.beef_cattle_records.2021,"a leche: 66 de 1.265, frente a 12 de 78. Pero en un sector mucho mayor eso es un 5,2 %, y sus ca"
+17,12,cifra (etiquetada),art.dairy_cattle_records.lost_2021_2025,"rt.beef_cattle_records.lost_2021_2025--> de 1.265, frente a 12 de 78. Pero en un sector mucho mayor"
+17,78,cifra (etiquetada),rural.dairy_cattle_records.2021,"rente a 12 de 78. Pero en un sector mucho mayor eso es un 5,2 %, y sus cabezas bajan un 3,0 %. El pa"
+17,"5,2",cifra,rural.beef_cattle_records.change_2021_2025_pct,"le_records.2021-->. Pero en un sector mucho mayor eso es un 5,2 %, y sus cabezas bajan un 3,0 %. El"
+17,"3,0",cifra,rural.beef_cattle_heads.change_2021_2025_pct,"sector mucho mayor eso es un 5,2 %, y sus cabezas bajan un 3,0 %. El pasto declarado no muestra una"
+17,2023,año,,"declarado no muestra una caída: con cambios de etiquetas en 2023 y 2025, acaba un 4,2 % por encima,"
+17,2025,año,,"do no muestra una caída: con cambios de etiquetas en 2023 y 2025, acaba un 4,2 % por encima, de 29.5"
+17,"4,2",cifra (etiquetada),rural.pasture_ha.change_2021_2025_pct,"na caída: con cambios de etiquetas en 2023 y 2025, acaba un 4,2 % por encima, de 29.549 a 30.782 hec"
+17,29.549,cifra,rural.pasture_ha.2021,"--rural.pasture_ha.change_2021_2025_pct--> % por encima, de 29.549 a 30.782 hectáreas."
+17,30.782,cifra,rural.pasture_ha.2025,"asture_ha.change_2021_2025_pct--> % por encima, de 29.549 a 30.782 hectáreas."
+19,21,cifra (etiquetada),rural.dairy_cattle_municipios.2021,"cipios con al menos una explotación de vacuno de leche eran 21 en 2021 y son 15 en 2025. Karrantza,"
+19,2021,año,,"e leche eran 21 en 2021 y son 15 en 2025. Karrantza, en las Encartaciones, reúne hoy 47 de las 66<!-"
+19,15,cifra (etiquetada),rural.dairy_cattle_municipios.2025,"n 21 en 2021 y son 15 en 2025. Karrantza, en las Encartaciones, reúne hoy 47 de las 66<!--rural.dai"
+19,2025,año,,"n 2021 y son 15 en 2025. Karrantza, en las Encartaciones, reúne hoy 47 de las 66 explotaciones (el 7"
+19,47,cifra (etiquetada),rural.karrantza_dairy_records.2025,"2025--> en 2025. Karrantza, en las Encartaciones, reúne hoy 47 de las 66 explotaciones (el 71,2 %) y"
+19,66,cifra (etiquetada),rural.dairy_cattle_records.2025,"eúne hoy 47 de las 66 explotaciones (el 71,2 %) y el 77,8 % de sus cabezas."
+19,"71,2",cifra,rural.karrantza_share_records.2025,"66 explotaciones (el 71,2 %) y el 77,8 % de sus cabezas."
+19,"77,8",cifra,rural.karrantza_share_heads.2025,"dairy_cattle_records.2025--> explotaciones (el 71,2 %) y el 77,8 % de sus cabezas."
+25,1,número de gráfico,,"![Gráfico 1. La leche cae; la carne y el pasto aguantan. Índice, ejercicio 2021 = 100.]"
+25,2021,año,,"leche cae; la carne y el pasto aguantan. Índice, ejercicio 2021 = 100.]"
+25,100,base del índice,,"cae; la carne y el pasto aguantan. Índice, ejercicio 2021 = 100.]"
+27,2021,año,,"Con 2021 como base, las dos líneas azules (explotaciones de leche y sus cabezas) suben en 2022 y se"
+27,2022,año,,neas azules (explotaciones de leche y sus cabezas) suben en 2022 y se despegan a partir de 2023; las
+27,2023,año,,"eche y sus cabezas) suben en 2022 y se despegan a partir de 2023; las naranjas, la carne, se quedan"
+27,"6,0",cifra,rural.all_cattle_records.change_2021_2025_pct,"ando carne, leche y el resto de orientaciones, retrocede un 6,0 % en registros y un 4,7 % en cabezas"
+27,"4,7",cifra,rural.all_cattle_heads.change_2021_2025_pct,"esto de orientaciones, retrocede un 6,0 % en registros y un 4,7 % en cabezas: de 36.405 a 34.687. El"
+27,36.405,cifra,rural.all_cattle_heads.2021,", retrocede un 6,0 % en registros y un 4,7 % en cabezas: de 36.405 a 34.687. El ovino de carne pasa"
+27,34.687,cifra,rural.all_cattle_heads.2025,"de un 6,0 % en registros y un 4,7 % en cabezas: de 36.405 a 34.687. El ovino de carne pasa de 1.786"
+27,1.786,cifra,rural.meat_sheep_records.2021,% en cabezas: de 36.405 a 34.687. El ovino de carne pasa de 1.786 registros a 1.746.
+27,1.746,cifra,rural.meat_sheep_records.2025,6.405 a 34.687. El ovino de carne pasa de 1.786 registros a 1.746.
+29,2023,año,,"El pasto tiene matices: su línea baja en 2023 y salta en 2025, dos escalones que coinciden con cambi"
+29,2025,año,,"El pasto tiene matices: su línea baja en 2023 y salta en 2025, dos escalones que coinciden con cambi"
+29,2023,año,,en con cambios en las etiquetas de cultivo (la nueva PAC en 2023 y una reescritura en 2025). Por eso
+29,2025,año,,"uetas de cultivo (la nueva PAC en 2023 y una reescritura en 2025). Por eso no leemos ese 4,2 % como"
+29,"4,2",cifra (etiquetada),rural.pasture_ha.change_2021_2025_pct,"C en 2023 y una reescritura en 2025). Por eso no leemos ese 4,2 % como un crecimiento. Lo que la ser"
+31,63,cifra (etiquetada),rural.dairy_cattle_median_heads.2021,más grandes. La mediana de cabezas por explotación sube de 63 en 2021 a 71 en 2025: se van las pequ
+31,2021,año,,ón sube de 63 en 2021 a 71 en 2025: se van las pequeñas antes que las grandes.
+31,71,cifra (etiquetada),rural.dairy_cattle_median_heads.2025,de 63 en 2021 a 71 en 2025: se van las pequeñas antes que las grandes.
+31,2025,año,,en 2021 a 71 en 2025: se van las pequeñas antes que las grandes.
+35,2,número de gráfico,,"![Gráfico 2. Explotaciones de vacuno de leche por ejercicio, Karrantza y resto de Bizkaia.]"
+37,52,cifra (etiquetada),rural.karrantza_dairy_records.2021,la leche vizcaína es minoritaria y dispersa. El valle tenía 52 explotaciones de vacuno de leche en 2
+37,2021,año,,a_dairy_records.2021--> explotaciones de vacuno de leche en 2021 y tiene 47 en 2025; su peso en el t
+37,47,cifra (etiquetada),rural.karrantza_dairy_records.2025,ds.2021--> explotaciones de vacuno de leche en 2021 y tiene 47 en 2025; su peso en el total ha subid
+37,2025,año,,"2021 y tiene 47 en 2025; su peso en el total ha subido del 66,7 % al 71,2 % de los registros y del 7"
+37,"66,7",cifra,rural.karrantza_share_records.2021,"_records.2025--> en 2025; su peso en el total ha subido del 66,7 % al 71,2 % de los registros y del"
+37,"71,2",cifra,rural.karrantza_share_records.2025,"025--> en 2025; su peso en el total ha subido del 66,7 % al 71,2 % de los registros y del 73,3 % al"
+37,"73,3",cifra,rural.karrantza_share_heads.2021,"total ha subido del 66,7 % al 71,2 % de los registros y del 73,3 % al 77,8 % de las cabezas, que sum"
+37,"77,8",cifra,rural.karrantza_share_heads.2025,"ubido del 66,7 % al 71,2 % de los registros y del 73,3 % al 77,8 % de las cabezas, que suman 4.914."
+37,4.914,cifra,rural.karrantza_dairy_heads.2025,"registros y del 73,3 % al 77,8 % de las cabezas, que suman 4.914. En el resto de Bizkaia quedan 19"
+37,19,cifra (etiquetada),art.dairy_cattle_records_outside_karrantza.2025,"las cabezas, que suman 4.914. En el resto de Bizkaia quedan 19 explotaciones con 1.403 cabezas (el 2"
+37,1.403,cifra,art.dairy_cattle_heads_outside_karrantza.2025,"_cattle_records_outside_karrantza.2025--> explotaciones con 1.403 cabezas (el 22,2 %), repartidas po"
+37,"22,2",cifra,art.dairy_cattle_heads_outside_karrantza_share.2025,"tside_karrantza.2025--> explotaciones con 1.403 cabezas (el 22,2 %), repartidas por 14 municipios: M"
+37,14,cifra (etiquetada),art.dairy_cattle_municipios_outside_karrantza.2025,"explotaciones con 1.403 cabezas (el 22,2 %), repartidas por 14 municipios: Muskiz tiene 3; Elorrio,"
+37,3,cifra (etiquetada),art.dairy_cattle_records_muskiz.2025,"nicipios_outside_karrantza.2025--> municipios: Muskiz tiene 3; Elorrio, Errigoiti y Galdames, 2 cada"
+37,2,cifra (etiquetada),art.dairy_cattle_records_galdames.2025,"ttle_records_muskiz.2025-->; Elorrio, Errigoiti y Galdames, 2 cada uno, y los otros 10, una cada uno"
+37,10,cifra (etiquetada),art.dairy_cattle_municipios_with_one_record.2025,"dairy_cattle_records_galdames.2025--> cada uno, y los otros 10, una cada uno. El municipio con más c"
+37,245,cifra,art.dairy_cattle_heads_gatika.2025,"El municipio con más cabezas fuera del valle es Gatika, con 245 en una sola explotación."
+39,2015,año,,La concentración tampoco es nueva. En octubre de 2015 la prensa del sector recogía una comparecencia
+41,2016,año,,"la S.A.T. Valle de Karrantza, vende su leche a Eroski desde 2016 bajo la marca de leche vasca de la"
+41,2026,año,,"ena. Su presidente, Martin Crespo, resumía en septiembre de 2026 la ventaja de vender con contrato e"
+45,"15,4",cifra,rural.dairy_cattle_records.change_2021_2025_pct,"La pregunta natural ante una caída del 15,4 % es si esas granjas desaparecen. El registro no lo dice"
+45,2023,año,,"ctamente, pero permite acercarse, porque desde el ejercicio 2023 anota casi siempre la parcela de ca"
+45,2023,año,,Hemos emparejado las parcelas que tenían vacuno de leche en 2023 con lo que figura en esas mismas pa
+45,2025,año,,leche en 2023 con lo que figura en esas mismas parcelas en 2025. El emparejamiento sigue un terreno
+45,2025,año,,"erreno, no a una persona: si una parcela lechera aparece en 2025 con vacuno de carne, puede tratarse"
+47,3,número de gráfico,,![Gráfico 3. Parcelas que eran de leche en 2023 y ya no lo son en 2025.]
+47,2023,año,,![Gráfico 3. Parcelas que eran de leche en 2023 y ya no lo son en 2025.]
+47,2025,año,,ico 3. Parcelas que eran de leche en 2023 y ya no lo son en 2025.]
+49,73,cifra (etiquetada),rural.transition_cattle_2023_2025.dairy_keys_from,"De 73 parcelas con vacuno de leche en 2023, 10 ya no lo tienen e"
+49,2023,año,,"023_2025.dairy_keys_from--> parcelas con vacuno de leche en 2023, 10 ya no lo tienen en 2025. Solo 3"
+49,10,cifra (etiquetada),rural.transition_cattle_2023_2025.lost,"25.dairy_keys_from--> parcelas con vacuno de leche en 2023, 10 ya no lo tienen en 2025. Solo 3 de es"
+49,2025,año,,ural.transition_cattle_2023_2025.lost--> ya no lo tienen en 2025. Solo 3 de esas 10 desaparecen del
+49,3,cifra (etiquetada),rural.transition_cattle_2023_2025.left_registry,tion_cattle_2023_2025.lost--> ya no lo tienen en 2025. Solo 3 de esas 10 desaparecen del registro bo
+49,10,cifra (etiquetada),rural.transition_cattle_2023_2025.lost,-rural.transition_cattle_2023_2025.left_registry--> de esas 10 desaparecen del registro bovino; suma
+49,148,cifra,rural.transition_cattle_2023_2025.left_registry_heads,_2023_2025.lost--> desaparecen del registro bovino; sumaban 148 cabezas. Las otras 7 siguen con bovi
+49,7,cifra (etiquetada),rural.transition_cattle_2023_2025.relabelled,"parecen del registro bovino; sumaban 148 cabezas. Las otras 7 siguen con bovino en la misma parcela,"
+49,5,cifra (etiquetada),rural.transition_cattle_2023_2025.n_reetiquetada_carne,"uen con bovino en la misma parcela, pero con otra etiqueta: 5 han pasado a la carne, 1 a producción"
+49,1,cifra (etiquetada),art.transition_cattle_2023_2025.n_mixta,"le_2023_2025.n_reetiquetada_carne--> han pasado a la carne, 1 a producción mixta y 1 a recría de nov"
+49,1,cifra (etiquetada),art.transition_cattle_2023_2025.n_recria,transition_cattle_2023_2025.n_mixta--> a producción mixta y 1 a recría de novillas. Esas 7 parcelas
+49,7,cifra (etiquetada),rural.transition_cattle_2023_2025.relabelled,"ion_cattle_2023_2025.n_recria--> a recría de novillas. Esas 7 parcelas sumaban 703 cabezas en 2023,"
+49,703,cifra,rural.transition_cattle_2023_2025.relabelled_heads,".transition_cattle_2023_2025.relabelled--> parcelas sumaban 703 cabezas en 2023, 445 de ellas en la"
+49,2023,año,,"tle_2023_2025.relabelled--> parcelas sumaban 703 cabezas en 2023, 445 de ellas en la que pasa a mixt"
+49,445,cifra,art.transition_cattle_2023_2025.relabelled_mixta_heads,"23_2025.relabelled--> parcelas sumaban 703 cabezas en 2023, 445 de ellas en la que pasa a mixta, una"
+51,2023,año,,"Hay un hueco. En 2023, 5 registros de vacuno de leche no tenían parcela y no se pueden emparejar. Tr"
+51,5,cifra (etiquetada),art.cattle_dairy_records_blank_parcel.2023,"Hay un hueco. En 2023, 5 registros de vacuno de leche no tenían parcela y no se pueden emparejar. Tr"
+51,3,cifra (etiquetada),art.dairy_cattle_records_muskiz.2025,"y no se pueden emparejar. Tres son de Muskiz, que sigue con 3 explotaciones de leche en 2025. Los ot"
+51,2025,año,,"iry_cattle_records_muskiz.2025--> explotaciones de leche en 2025. Los otros 2, en Bermeo y Ortuella,"
+51,2,cifra (etiquetada),art.cattle_dairy_records_blank_parcel_left_dairy.2025,"ds_muskiz.2025--> explotaciones de leche en 2025. Los otros 2, en Bermeo y Ortuella, dejan de figura"
+51,7,cifra (etiquetada),rural.transition_cattle_2023_2025.relabelled,"os contamos como salidas del registro, el resultado pasa de 7 de 10 a 7 de"
+51,10,cifra (etiquetada),rural.transition_cattle_2023_2025.lost,de 7 de 10 a 7 de 12<!--art.transition_cattle_2023_2025.lost_incl_blank_ex
+51,7,cifra (etiquetada),rural.transition_cattle_2023_2025.relabelled,led--> de 10 a 7 de 12: sigue siendo más de la mitad.
+51,12,cifra (etiquetada),art.transition_cattle_2023_2025.lost_incl_blank_exits,> a 7 de 12: sigue siendo más de la mitad.
+53,63,cifra (etiquetada),rural.births.dairy_proxy_farms.2023,cada ternero lleva el código REGA de su explotación. De las 63 explotaciones donde en 2023 nacieron
+53,2023,año,,"ral.births.dairy_proxy_farms.2023--> explotaciones donde en 2023 nacieron 10 o más terneros Frisona,"
+53,10,umbral (definición de rural.births.dairy_proxy_farms),rural.births.dairy_proxy_farms.2023,"ry_proxy_farms.2023--> explotaciones donde en 2023 nacieron 10 o más terneros Frisona, 13 quedan por"
+53,13,cifra (etiquetada),art.births.cohort2023_fate_2025.below_threshold,"otaciones donde en 2023 nacieron 10 o más terneros Frisona, 13 quedan por debajo de ese umbral en 20"
+53,2025,año,,"_2025.below_threshold--> quedan por debajo de ese umbral en 2025. De esas 13, 9 siguen registrando n"
+53,13,cifra (etiquetada),art.births.cohort2023_fate_2025.below_threshold,"reshold--> quedan por debajo de ese umbral en 2025. De esas 13, 9 siguen registrando nacimientos de"
+53,9,cifra (etiquetada),art.births.cohort2023_fate_2025.still_calving,"s 13, 9 siguen registrando nacimientos de bovino (7 con algún"
+53,7,cifra (etiquetada),rural.births.cohort2023_fate_2025.fewer_frisona,.still_calving--> siguen registrando nacimientos de bovino (7 con algún ternero Frisona y 2 sin ning
+53,2,cifra (etiquetada),rural.births.cohort2023_fate_2025.calves_no_frisona,2023_fate_2025.fewer_frisona--> con algún ternero Frisona y 2 sin ninguno) y solo 4 no registran nin
+53,4,cifra (etiquetada),rural.births.cohort2023_fate_2025.no_calves,hort2023_fate_2025.calves_no_frisona--> sin ninguno) y solo 4 no registran ninguno. Las dos fuentes
+55,2022,año,,"En 2022, con los piensos disparados, los ganaderos vascos mandaban vacas de ordeño al matadero porqu"
+57,38,cifra (etiquetada),rural.dairy_sheep_records.2021,"no de leche muestra el mismo patrón. Sus registros bajan de 38 en 2021 a 27 en 2025, pero la mayor p"
+57,2021,año,,"gistros bajan de 38 en 2021 a 27 en 2025, pero la mayor parte de esa caída, 7 de 11<!--art.dairy_she"
+57,27,cifra (etiquetada),rural.dairy_sheep_records.2025,"bajan de 38 en 2021 a 27 en 2025, pero la mayor parte de esa caída, 7 de 11<!--art.dairy_sheep_reco"
+57,2025,año,,"021--> en 2021 a 27 en 2025, pero la mayor parte de esa caída, 7 de 11, llega en el salto del eje"
+57,7,cifra (etiquetada),art.dairy_sheep_records.lost_2022_2023,"_records.2025--> en 2025, pero la mayor parte de esa caída, 7 de 11, llega en el salto del ejercicio"
+57,11,cifra (etiquetada),art.dairy_sheep_records.lost_2021_2025,"sa caída, 7 de 11, llega en el salto del ejercicio 2022 al 2023 (de 37 a 30<!--rural.dairy_shee"
+57,2022,año,,"_records.lost_2021_2025-->, llega en el salto del ejercicio 2022 al 2023 (de 37 a 30), justo cuando"
+57,2023,año,,".lost_2021_2025-->, llega en el salto del ejercicio 2022 al 2023 (de 37 a 30), justo cuando cambia l"
+57,37,cifra (etiquetada),rural.dairy_sheep_records.2022,"1_2025-->, llega en el salto del ejercicio 2022 al 2023 (de 37 a 30), justo cuando cambia la forma d"
+57,30,cifra (etiquetada),rural.dairy_sheep_records.2023,"2022 al 2023 (de 37 a 30), justo cuando cambia la forma de registrar. Emparejadas por parcela, entr"
+57,2023,año,,"ambia la forma de registrar. Emparejadas por parcela, entre 2023 y 2025 se pierden 5 parcelas de ovi"
+57,2025,año,,"a forma de registrar. Emparejadas por parcela, entre 2023 y 2025 se pierden 5 parcelas de ovino de l"
+57,5,cifra (etiquetada),rural.transition_sheep_2023_2025.lost,"trar. Emparejadas por parcela, entre 2023 y 2025 se pierden 5 parcelas de ovino de leche: 4 siguen c"
+57,4,cifra (etiquetada),rural.transition_sheep_2023_2025.relabelled,"nsition_sheep_2023_2025.lost--> parcelas de ovino de leche: 4 siguen con ovino reetiquetado, 3 de el"
+57,3,cifra (etiquetada),rural.transition_sheep_2023_2025.n_reetiquetada_carne,"heep_2023_2025.relabelled--> siguen con ovino reetiquetado, 3 de ellas como carne, y solo 1 sale del"
+57,1,cifra (etiquetada),rural.transition_sheep_2023_2025.left_registry,"23_2025.n_reetiquetada_carne--> de ellas como carne, y solo 1 sale del registro. En el ovino de lech"
+63,4,número de gráfico,,"![Gráfico 4. Terneros nacidos por raza, 2023-2025.]"
+63,2023,año,,"![Gráfico 4. Terneros nacidos por raza, 2023-2025.]"
+63,2025,año,,"![Gráfico 4. Terneros nacidos por raza, 2023-2025.]"
+65,10,umbral (definición de rural.births.dairy_proxy_farms),rural.births.dairy_proxy_farms.2023,vidad. Tomamos como indicador las explotaciones donde nacen 10 o más terneros de raza Frisona en un
+65,63,cifra (etiquetada),rural.births.dairy_proxy_farms.2023,"nde nacen 10 o más terneros de raza Frisona en un año. Eran 63 en 2023, 60 en 2024 y 53 en 2025:"
+65,2023,año,,"n año. Eran 63 en 2023, 60 en 2024 y 53 en 2025: un 15,9 % menos en dos años. Los terneros Frisona"
+65,60,cifra (etiquetada),rural.births.dairy_proxy_farms.2024,"Eran 63 en 2023, 60 en 2024 y 53 en 2025: un 15,9 % menos en dos años. Los terneros Frisona pas"
+65,2024,año,,"-> en 2023, 60 en 2024 y 53 en 2025: un 15,9 % menos en dos años. Los terneros Frisona pasan de 2.57"
+65,53,cifra (etiquetada),rural.births.dairy_proxy_farms.2025,"023, 60 en 2024 y 53 en 2025: un 15,9 % menos en dos años. Los terneros Frisona pasan de 2.576 a 2.1"
+65,2025,año,,"> en 2024 y 53 en 2025: un 15,9 % menos en dos años. Los terneros Frisona pasan de 2.576 a 2.176 (−1"
+65,"15,9",cifra,rural.births.dairy_proxy_farms.change_2023_2025_pct,"y 53 en 2025: un 15,9 % menos en dos años. Los terneros Frisona pasan de 2.576 a 2.176 (−15,5 %), m"
+65,2.576,cifra,rural.births.frisona_calves.2023,"un 15,9 % menos en dos años. Los terneros Frisona pasan de 2.576 a 2.176 (−15,5 %), mientras el tot"
+65,2.176,cifra,rural.births.frisona_calves.2025,"% menos en dos años. Los terneros Frisona pasan de 2.576 a 2.176 (−15,5 %), mientras el total de te"
+65,"15,5",cifra,rural.births.frisona_calves.change_2023_2025_pct,"en dos años. Los terneros Frisona pasan de 2.576 a 2.176 (−15,5 %), mientras el total de terneros n"
+65,16.888,cifra,rural.births.calves.2023,"entras el total de terneros nacidos en Bizkaia no se mueve: 16.888 en 2023, 16.511 en 2024 y 16.797"
+65,2023,año,,"total de terneros nacidos en Bizkaia no se mueve: 16.888 en 2023, 16.511 en 2024 y 16.797 en 2025."
+65,16.511,cifra,rural.births.calves.2024,"de terneros nacidos en Bizkaia no se mueve: 16.888 en 2023, 16.511 en 2024 y 16.797 en 2025."
+65,2024,año,,"s nacidos en Bizkaia no se mueve: 16.888 en 2023, 16.511 en 2024 y 16.797 en 2025."
+65,16.797,cifra,rural.births.calves.2025,"os en Bizkaia no se mueve: 16.888 en 2023, 16.511 en 2024 y 16.797 en 2025."
+65,2025,año,,"aia no se mueve: 16.888 en 2023, 16.511 en 2024 y 16.797 en 2025."
+67,2023,año,,"Esta serie empieza en 2023, así que hay que compararla con el registro en la misma ventana. Entre 20"
+67,2023,año,,y que compararla con el registro en la misma ventana. Entre 2023 y 2025 los registros lecheros bajan
+67,2025,año,,"ompararla con el registro en la misma ventana. Entre 2023 y 2025 los registros lecheros bajan un 5,7"
+67,"5,7",cifra,art.dairy_cattle_records.change_2023_2025_pct,"ventana. Entre 2023 y 2025 los registros lecheros bajan un 5,7 % (de 70 a 66) y sus cabezas, un 11,"
+67,70,cifra (etiquetada),rural.dairy_cattle_records.2023,"Entre 2023 y 2025 los registros lecheros bajan un 5,7 % (de 70 a 66) y sus cabezas, un 11,8 %; la le"
+67,66,cifra (etiquetada),rural.dairy_cattle_records.2025,"jan un 5,7 % (de 70 a 66) y sus cabezas, un 11,8 %; la leche producida, según el Gobierno Vasco, un"
+67,"11,8",cifra,art.dairy_cattle_heads.change_2023_2025_pct,"66) y sus cabezas, un 11,8 %; la leche producida, según el Gobierno Vasco, un 11,0 %. Tres fuentes c"
+67,"11,0",cifra,art.ext.gv_milk_total.change_2023_2025_pct,"un 11,8 %; la leche producida, según el Gobierno Vasco, un 11,0 %. Tres fuentes construidas de form"
+67,2023,año,,"ayendo en los dos años posteriores al cambio de registro de 2023, y los nacimientos caen más deprisa"
+69,63,cifra (etiquetada),rural.births.dairy_proxy_farms.2023,"crucen más sus vacas para vender mejor los terneros. En las 63 explotaciones lecheras de 2023, la cu"
+69,2023,año,,".births.dairy_proxy_farms.2023--> explotaciones lecheras de 2023, la cuota de terneros cruzados (de"
+69,"31,0",cifra,rural.births.cohort2023_mestizo_share.2023,"la cuota de terneros cruzados (de cualquier cruce) pasa del 31,0 % al 35,2 % en 2024 y se queda en e"
+69,"35,2",cifra (etiquetada),rural.births.cohort2023_mestizo_share.2024,"e terneros cruzados (de cualquier cruce) pasa del 31,0 % al 35,2 % en 2024 y se queda en el 35,2 % e"
+69,2024,año,,"35,2 % en 2024 y se queda en el 35,2 % en 2025. Esos 4,2 puntos son del"
+69,"35,2",cifra (etiquetada),rural.births.cohort2023_mestizo_share.2025,"cohort2023_mestizo_share.2024--> % en 2024 y se queda en el 35,2 % en 2025. Esos 4,2 puntos son del"
+69,2025,año,,"35,2 % en 2025. Esos 4,2 puntos son del orden de 140 terneros cruzados más, frente a 400 terneros F"
+69,"4,2",cifra (etiquetada),art.births.cohort2023_mestizo_share.change_pts,"ral.births.cohort2023_mestizo_share.2025--> % en 2025. Esos 4,2 puntos son del orden de 140 terneros"
+69,140,cifra,art.births.cohort2023_mestizo_extra_2025_approx,"ort2023_mestizo_share.change_pts--> puntos son del orden de 140 terneros cruzados más, frente a 400"
+69,400,cifra,art.births.frisona_calves.drop_2023_2025,"puntos son del orden de 140 terneros cruzados más, frente a 400 terneros Frisona menos en todo Bizka"
+71,639,cifra,rural.births.native_terreña.2023,"as del país ganan terreno. Los terneros de Terreña pasan de 639 a 795 y los de Monchina, de 348 a 44"
+71,795,cifra,rural.births.native_terreña.2025,"país ganan terreno. Los terneros de Terreña pasan de 639 a 795 y los de Monchina, de 348 a 440. Con"
+71,348,cifra,rural.births.native_monchina.2023,"erneros de Terreña pasan de 639 a 795 y los de Monchina, de 348 a 440. Con la Pirenaica (de 1.758 a"
+71,440,cifra,rural.births.native_monchina.2025,"s de Terreña pasan de 639 a 795 y los de Monchina, de 348 a 440. Con la Pirenaica (de 1.758 a 1.733)"
+71,1.758,cifra,rural.births.native_pirenaica.2023,"a 795 y los de Monchina, de 348 a 440. Con la Pirenaica (de 1.758 a 1.733) y la Betizu (de 41 a 42),"
+71,1.733,cifra,rural.births.native_pirenaica.2025,"los de Monchina, de 348 a 440. Con la Pirenaica (de 1.758 a 1.733) y la Betizu (de 41 a 42), las cua"
+71,41,cifra (etiquetada),rural.births.native_betizu.2023,"a 440. Con la Pirenaica (de 1.758 a 1.733) y la Betizu (de 41 a 42), las cuatro razas suman 3.010 t"
+71,42,cifra (etiquetada),rural.births.native_betizu.2025,"y la Betizu (de 41 a 42), las cuatro razas suman 3.010 terneros en 2025, frente a 2.786 en 2023. Ya"
+71,3.010,cifra,rural.births.native_total.2025,"rural.births.native_betizu.2025-->), las cuatro razas suman 3.010 terneros en 2025, frente a 2.786 e"
+71,2025,año,,"e_betizu.2025-->), las cuatro razas suman 3.010 terneros en 2025, frente a 2.786 en 2023. Ya en 2023"
+71,2.786,cifra,rural.births.native_total.2023,">), las cuatro razas suman 3.010 terneros en 2025, frente a 2.786 en 2023. Ya en 2023 nacían más ter"
+71,2023,año,,"uatro razas suman 3.010 terneros en 2025, frente a 2.786 en 2023. Ya en 2023 nacían más terneros de"
+71,2023,año,,"suman 3.010 terneros en 2025, frente a 2.786 en 2023. Ya en 2023 nacían más terneros de estas cuatro"
+71,2025,año,,acían más terneros de estas cuatro razas que de Frisona; en 2025 la distancia es mucho mayor.
+75,5.854,cifra,rural.ext.censo_dairy_holdings.1989,de una pendiente larga. El Censo Agrario contaba en Bizkaia 5.854 explotaciones con vacas lecheras e
+75,1989,año,,"ontaba en Bizkaia 5.854 explotaciones con vacas lecheras en 1989, 1.559 en 1999 y 437 en 2009, según"
+75,1.559,cifra,rural.ext.censo_dairy_holdings.1999,"en Bizkaia 5.854 explotaciones con vacas lecheras en 1989, 1.559 en 1999 y 437 en 2009, según Eusta"
+75,1999,año,,"ia 5.854 explotaciones con vacas lecheras en 1989, 1.559 en 1999 y 437 en 2009, según Eustat. El cen"
+75,437,cifra,rural.ext.censo_dairy_holdings.2009,"4 explotaciones con vacas lecheras en 1989, 1.559 en 1999 y 437 en 2009, según Eustat. El censo de 2"
+75,2009,año,,"taciones con vacas lecheras en 1989, 1.559 en 1999 y 437 en 2009, según Eustat. El censo de 2020, de"
+75,2020,año,,"989, 1.559 en 1999 y 437 en 2009, según Eustat. El censo de 2020, del INE, con un método no idéntico"
+75,157,cifra,rural.ext.censo_dairy_holdings.2020,"E, con un método no idéntico al de Eustat, deja la cifra en 157, un 64,1 % menos que once años antes"
+75,"64,1",cifra,rural.ext.censo_dairy_holdings.change_2009_2020_pct,"n método no idéntico al de Eustat, deja la cifra en 157, un 64,1 % menos que once años antes. Las va"
+75,31.215,cifra,rural.ext.censo_dairy_cows.1989,s que once años antes. Las vacas lecheras censadas pasan de 31.215 en 1989 a 6.103 en 2020.
+75,1989,año,,años antes. Las vacas lecheras censadas pasan de 31.215 en 1989 a 6.103 en 2020.
+75,6.103,cifra,rural.ext.censo_dairy_cows.2020,ntes. Las vacas lecheras censadas pasan de 31.215 en 1989 a 6.103 en 2020.
+75,2020,año,,vacas lecheras censadas pasan de 31.215 en 1989 a 6.103 en 2020.
+77,5,número de gráfico,,![Gráfico 5. Explotaciones con vacas lecheras en Bizkaia según cada Censo Agrario.]
+81,"65,5",cifra,rural.ext.gv_milk_total_thousand_l.2009,"co permite medir la leche en sí, en litros. Bizkaia produjo 65,5 millones de litros de leche de vaca"
+81,2009,año,,"Bizkaia produjo 65,5 millones de litros de leche de vaca en 2009 y tocó un primer fondo en 2013, con"
+81,2013,año,,"e litros de leche de vaca en 2009 y tocó un primer fondo en 2013, con 51,2 millones. La producción y"
+81,"51,2",cifra,rural.ext.gv_milk_total_thousand_l.2013,"e leche de vaca en 2009 y tocó un primer fondo en 2013, con 51,2 millones. La producción ya subía an"
+81,"55,0",cifra,rural.ext.gv_milk_total_thousand_l.2014,"oducción ya subía antes de que acabaran las cuotas lácteas: 55,0 millones en 2014 y 56,9 en 2015, el"
+81,2014,año,,"antes de que acabaran las cuotas lácteas: 55,0 millones en 2014 y 56,9 en 2015, el año en que la Un"
+81,"56,9",cifra (etiquetada),rural.ext.gv_milk_total_thousand_l.2015,"de que acabaran las cuotas lácteas: 55,0 millones en 2014 y 56,9 en 2015, el año en que la Unión Eur"
+81,2015,año,,"014 y 56,9 en 2015, el año en que la Unión Europea las suprimió tras tres décadas (el régimen se ext"
+81,31,día,,"las suprimió tras tres décadas (el régimen se extinguió el 31 de marzo de 2015, recuerda un análisi"
+81,2015,año,,"ras tres décadas (el régimen se extinguió el 31 de marzo de 2015, recuerda un análisis publicado en"
+81,"62,1",cifra,rural.ext.gv_milk_total_thousand_l.2017,"icado en *Agronews Castilla y León*). Siguió subiendo hasta 62,1 millones en 2017; después retrocede"
+81,2017,año,,"s Castilla y León*). Siguió subiendo hasta 62,1 millones en 2017; después retrocede hasta 2019, se m"
+81,2019,año,,"biendo hasta 62,1 millones en 2017; después retrocede hasta 2019, se mantiene en 2020 y, desde 2021,"
+81,2020,año,,"lones en 2017; después retrocede hasta 2019, se mantiene en 2020 y, desde 2021, baja todos los años:"
+81,2021,año,,"después retrocede hasta 2019, se mantiene en 2020 y, desde 2021, baja todos los años: 57,7 millones"
+81,"57,7",cifra,rural.ext.gv_milk_total_thousand_l.2021,"19, se mantiene en 2020 y, desde 2021, baja todos los años: 57,7 millones en 2021 y 44,2 millones en"
+81,2021,año,,"n 2020 y, desde 2021, baja todos los años: 57,7 millones en 2021 y 44,2 millones en 2025. Es un 23,5"
+81,"44,2",cifra,rural.ext.gv_milk_total_thousand_l.2025,"y, desde 2021, baja todos los años: 57,7 millones en 2021 y 44,2 millones en 2025. Es un 23,5 % meno"
+81,2025,año,,"ja todos los años: 57,7 millones en 2021 y 44,2 millones en 2025. Es un 23,5 % menos en cuatro años"
+81,"23,5",cifra,rural.ext.gv_milk_total.change_2021_2025_pct,"años: 57,7 millones en 2021 y 44,2 millones en 2025. Es un 23,5 % menos en cuatro años y un 32,6 %"
+81,"32,6",cifra,rural.ext.gv_milk_total.change_2009_2025_pct,",2 millones en 2025. Es un 23,5 % menos en cuatro años y un 32,6 % menos que en 2009. La leche que s"
+81,2009,año,,"Es un 23,5 % menos en cuatro años y un 32,6 % menos que en 2009. La leche que se vende a la industr"
+81,54.914,cifra,rural.ext.gv_milk_to_industry_thousand_l.2021,ue se vende a la industria láctea sigue el mismo camino: de 54.914 miles de litros en 2021 a 41.809
+81,2021,año,,láctea sigue el mismo camino: de 54.914 miles de litros en 2021 a 41.809 en 2025.
+81,41.809,cifra,rural.ext.gv_milk_to_industry_thousand_l.2025,sigue el mismo camino: de 54.914 miles de litros en 2021 a 41.809 en 2025.
+81,2025,año,,mismo camino: de 54.914 miles de litros en 2021 a 41.809 en 2025.
+83,6,número de gráfico,,"![Gráfico 6. Leche de vaca producida en Bizkaia, millones de litros, 2009-2025.]"
+83,2009,año,,"6. Leche de vaca producida en Bizkaia, millones de litros, 2009-2025.]"
+83,2025,año,,"eche de vaca producida en Bizkaia, millones de litros, 2009-2025.]"
+85,"23,5",cifra,rural.ext.gv_milk_total.change_2021_2025_pct,"La leche cae más deprisa (−23,5 %) que las cabezas del registro (−15,1 %). No conviene leer causa en"
+85,"15,1",cifra,rural.dairy_cattle_heads.change_2021_2025_pct,"he cae más deprisa (−23,5 %) que las cabezas del registro (−15,1 %). No conviene leer causa en esa d"
+85,2022,año,,"iniciones distintas. Pero es coherente con lo que se vio en 2022, cuando la subida del precio de los"
+87,2026,año,,rganización agraria Unión de Uniones estimaba en octubre de 2026 que en España desaparecen varias ex
+93,2026,año,,"del vacuno de carne y del ovino (*Radio Nervión*, marzo de 2026). «Estar al lado del primer sector"
+93,2027,año,,"n del presupuesto foral de Medio Natural y Agricultura para 2027, la comarca con más explotaciones s"
+93,2026,año,,"extensiva de ovino y vacuno de carne (*Deia*, noviembre de 2026)."
+95,10,cifra (etiquetada),art.dairy_cattle_records.drop_2022_2023,Diputación puede responder con sus propios archivos: de los 10 registros lecheros que faltan en el f
+95,2023,año,,"> registros lecheros que faltan en el fichero del ejercicio 2023, el año en que cambia la forma de a"
+97,2026,año,,"mbio cada año sin esperar al próximo censo. Si el ejercicio 2026 confirma la tendencia, Bizkaia no s"
+103,85,cifra (etiquetada),rural.dairy_cattle_rows_raw.2021,"nso. Con este criterio las filas brutas de vacuno de leche (85 en 2021, 69 en 2025) se quedan en 78"
+103,2021,año,,"cuno de leche (85 en 2021, 69 en 2025) se quedan en 78 y 66. Una clave"
+103,69,cifra (etiquetada),rural.dairy_cattle_rows_raw.2025,"e leche (85 en 2021, 69 en 2025) se quedan en 78 y 66. Una clave que"
+103,2025,año,,"21--> en 2021, 69 en 2025) se quedan en 78 y 66. Una clave que conserva también la parcela da 79<!--"
+103,78,cifra (etiquetada),rural.dairy_cattle_records.2021,--rural.dairy_cattle_rows_raw.2025--> en 2025) se quedan en 78 y 66. Una clave que conserva también
+103,66,cifra (etiquetada),rural.dairy_cattle_records.2025,25) se quedan en 78 y 66. Una clave que conserva también la parcela da 79 y 68<!--rural.dairy_cattle
+103,79,cifra (etiquetada),rural.dairy_cattle_records_alt_key.2021,cords.2025-->. Una clave que conserva también la parcela da 79 y 68: es el techo de la cifra. Dos ex
+103,68,cifra (etiquetada),rural.dairy_cattle_records_alt_key.2025,rcela da 79 y 68: es el techo de la cifra. Dos explotaciones distintas de un mismo municipio con idé
+107,2023,año,,> **El cambio de registro del ejercicio 2023.** En el fichero del ejercicio 2023 cambia la forma de
+107,2023,año,,registro del ejercicio 2023.** En el fichero del ejercicio 2023 cambia la forma de anotar: las fila
+107,77,cifra (etiquetada),rural.recording_change.dairy_rows_blank_parcel.2022,"r: las filas de leche (bovino y ovino) sin parcela pasan de 77 de 122 en 2022 a 13 de 110 en 2023, y"
+107,122,cifra,rural.recording_change.dairy_rows.2022,"--rural.recording_change.dairy_rows_blank_parcel.2022--> de 122 en 2022 a 13 de 110 en 2023, y el ca"
+107,2022,año,,".recording_change.dairy_rows_blank_parcel.2022--> de 122 en 2022 a 13 de 110 en 2023, y el campo de"
+107,13,cifra (etiquetada),rural.recording_change.dairy_rows_blank_parcel.2023,"ing_change.dairy_rows_blank_parcel.2022--> de 122 en 2022 a 13 de 110 en 2023, y el campo de capacid"
+107,110,cifra,rural.recording_change.dairy_rows.2023,"--rural.recording_change.dairy_rows_blank_parcel.2023--> de 110 en 2023, y el campo de capacidad del"
+107,2023,año,,".recording_change.dairy_rows_blank_parcel.2023--> de 110 en 2023, y el campo de capacidad del bovino"
+107,0,cifra (etiquetada),rural.recording_change.cattle_rows_with_capacidad.2022,l campo de capacidad del bovino aparece por primera vez (de 0 filas a 146). El mayor escalón de la s
+107,146,cifra,rural.recording_change.cattle_rows_with_capacidad.2023,recording_change.cattle_rows_with_capacidad.2022--> filas a 146). El mayor escalón de la serie leche
+107,80,cifra (etiquetada),rural.dairy_cattle_records.2022,"2--> filas a 146). El mayor escalón de la serie lechera, de 80 a 70 registros, cae en ese mismo fich"
+107,70,cifra (etiquetada),rural.dairy_cattle_records.2023,"erie lechera, de 80 a 70 registros, cae en ese mismo fichero. Por eso no atribuimos ese escalón ente"
+107,2023,año,,"tro con los nacimientos y con la leche producida solo entre 2023 y 2025, la ventana que ambos cubren"
+107,2025,año,,"los nacimientos y con la leche producida solo entre 2023 y 2025, la ventana que ambos cubren despué"
+109,2023,año,,"o necesariamente. El emparejamiento por parcela (ejercicios 2023 y 2025) sigue terrenos, no titulare"
+109,2025,año,,"ariamente. El emparejamiento por parcela (ejercicios 2023 y 2025) sigue terrenos, no titulares, y so"
+109,5,cifra (etiquetada),art.cattle_dairy_records_blank_parcel.2023,es distintas de un mismo municipio. Ese descarte deja fuera 5 registros de leche de 2023: 3 de Muski
+109,2023,año,,"le_dairy_records_blank_parcel.2023--> registros de leche de 2023: 3 de Muskiz, que sigue siendo lech"
+109,3,cifra (etiquetada),art.dairy_cattle_records_muskiz.2025,"ry_records_blank_parcel.2023--> registros de leche de 2023: 3 de Muskiz, que sigue siendo lechero, y"
+109,2,cifra (etiquetada),art.cattle_dairy_records_blank_parcel_left_dairy.2025,"cords_muskiz.2025--> de Muskiz, que sigue siendo lechero, y 2 que dejan la leche con destino descono"
+109,7,cifra (etiquetada),rural.transition_cattle_2023_2025.relabelled,"mo salidas, la proporción de parcelas reetiquetadas pasa de 7 de 10 a 7 de"
+109,10,cifra (etiquetada),rural.transition_cattle_2023_2025.lost,de 7 de 10 a 7 de 12<!--art.transition_cattle_2023_2025.lost_incl_blank_ex
+109,7,cifra (etiquetada),rural.transition_cattle_2023_2025.relabelled,led--> de 10 a 7 de 12. Las altas de parcela lechera entre 2023 y
+109,12,cifra (etiquetada),art.transition_cattle_2023_2025.lost_incl_blank_exits,> a 7 de 12. Las altas de parcela lechera entre 2023 y 2025 son sobre todo filas que en 2023 aún no
+109,2023,año,,ost_incl_blank_exits-->. Las altas de parcela lechera entre 2023 y 2025 son sobre todo filas que en
+109,2025,año,,l_blank_exits-->. Las altas de parcela lechera entre 2023 y 2025 son sobre todo filas que en 2023 aú
+109,2023,año,,rcela lechera entre 2023 y 2025 son sobre todo filas que en 2023 aún no tenían parcela (3 de 5 en va
+109,3,cifra (etiquetada),art.transition_cattle_2023_2025.new_in_blank_parcel_municipio,"025 son sobre todo filas que en 2023 aún no tenían parcela (3 de 5 en vacuno, 7<!--art.transition_sh"
+109,5,cifra (etiquetada),rural.transition_cattle_2023_2025.new,"sition_cattle_2023_2025.new_in_blank_parcel_municipio--> de 5 en vacuno, 7 de 9<!--rural.transition_"
+109,7,cifra (etiquetada),art.transition_sheep_2023_2025.new_in_blank_parcel_municipio,"de 5 en vacuno, 7 de 9 en ovino); por eso no las leemos como explot"
+109,9,cifra (etiquetada),rural.transition_sheep_2023_2025.new,nsition_sheep_2023_2025.new_in_blank_parcel_municipio--> de 9 en ovino); por eso no las leemos como
+109,2023,año,,de parcela aparecería como una pérdida y un alta. Antes de 2023 la mayoría de las filas de leche no
+109,2021,año,,"tenía parcela, así que este análisis no puede extenderse a 2021."
+111,2026,año,,tras. Las cifras de vacuno que el Gobierno Vasco remitió en 2026 al Parlamento Vasco (*elDiario.es*)
+113,2025,año,,"idos en el año del ejercicio, uno por crotal. El fichero de 2025 se extrajo el 15 de febrero de 2026"
+113,15,día,,"ejercicio, uno por crotal. El fichero de 2025 se extrajo el 15 de febrero de 2026; en bovino la prop"
+113,2026,año,,r crotal. El fichero de 2025 se extrajo el 15 de febrero de 2026; en bovino la proporción de nacimie
+115,2023,año,,"ras clave (pasto, pradera, forrajeras de prado); cambian en 2023 y en 2025, y el mapa de etiquetas a"
+115,2025,año,,"(pasto, pradera, forrajeras de prado); cambian en 2023 y en 2025, y el mapa de etiquetas a grupos se"

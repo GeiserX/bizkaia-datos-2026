@@ -1,0 +1,45 @@
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble the site
+        run: |
+          set -euo pipefail
+          mkdir -p _site/panel _site/articulo _site/video _site/datos
+          cp pages/index.html _site/
+          cp -R site/dashboard/. _site/panel/
+          rm -rf _site/panel/tools
+          cp articulo/index.html _site/articulo/
+          cp entregas/c-articulo/articulo.pdf _site/articulo/
+          cp pages/video/index.html pages/video/video.es.vtt pages/video/video.eu.vtt _site/video/
+          cp entregas/b-video/video.mp4 _site/video/
+          cp -R data/derived/. _site/datos/
+          for f in _site/index.html _site/panel/index.html _site/articulo/index.html _site/video/index.html _site/video/video.mp4; do
+            test -s "$f" || { echo "missing $f"; exit 1; }
+          done
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

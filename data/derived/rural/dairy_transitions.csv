@@ -1,0 +1,7 @@
+from,to,especie,dairy_keys_from,dairy_keys_to,lost,new,left_registry,left_registry_heads,relabelled,relabelled_heads,n_reetiquetada_carne,n_reetiquetada_mixta,n_reetiquetada_recria,n_reetiquetada_otra
+2023,2024,Bovidos,73,68,9,4,2,141,7,956,4,1,2,0
+2024,2025,Bovidos,68,68,2,2,0,0,2,22,2,0,0,0
+2023,2025,Bovidos,73,68,10,5,3,148,7,703,5,1,1,0
+2023,2024,Ovino,23,23,5,5,1,106,4,756,3,1,0,0
+2024,2025,Ovino,23,27,0,4,0,0,0,0,0,0,0,0
+2023,2025,Ovino,23,27,5,9,1,106,4,756,3,1,0,0

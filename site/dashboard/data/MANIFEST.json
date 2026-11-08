@@ -1,0 +1,82 @@
+{
+ "numbers.json": {
+  "source": "data/derived/bus/numbers.json",
+  "sha256": "cffed7ae6e49a1ee27bb09383b320af24d137f0bf26f8484377707bf2aa36f06",
+  "bytes": 44855
+ },
+ "events.json": {
+  "source": "data/derived/bus/events.json",
+  "sha256": "582c0c05efd603eb6ca9786e17aed2188087e05bce56468d72a2f9aab23f9355",
+  "bytes": 1907
+ },
+ "system_year.csv": {
+  "source": "data/derived/bus/system_year.csv",
+  "sha256": "14cf95065ee1253af94d3246589d031bca4eb09c528861726b797cb5c5544660",
+  "bytes": 570
+ },
+ "riders_month.csv": {
+  "source": "data/derived/bus/riders_month.csv",
+  "sha256": "b9c0da794212aff0399439a72f5f69b5db9ea55b11f3b8f8d591d80c0645b8e5",
+  "bytes": 7596
+ },
+ "riders_line_month.csv": {
+  "source": "data/derived/bus/riders_line_month.csv",
+  "sha256": "51939baa70e90cd34459bb9ef6a20b25253353474d47a6e9089bba2db54cd524",
+  "bytes": 406078
+ },
+ "tickets_month.csv": {
+  "source": "data/derived/bus/tickets_month.csv",
+  "sha256": "4b78e4d474eecaaf67dca3ff5e6c44e3455c9eb4ddc33faa6b5ba13bb4dc4ea5",
+  "bytes": 17126
+ },
+ "tickets_year.csv": {
+  "source": "data/derived/bus/tickets_year.csv",
+  "sha256": "a33713abed7949a85b9f4360258f8722d23b6ad8ab784fa87bc86ede14696758",
+  "bytes": 1942
+ },
+ "tickets_year_detail.csv": {
+  "source": "data/derived/bus/tickets_year_detail.csv",
+  "sha256": "37a139233af987d5050653bb524f707119bbc9ae01611e74a06250175e7d8605",
+  "bytes": 10119
+ },
+ "trips_line_year.csv": {
+  "source": "data/derived/bus/trips_line_year.csv",
+  "sha256": "a9dee9fcb3bee98c997c36e1da6698950161db2cd60d9116da530ecd004ea2c9",
+  "bytes": 41467
+ },
+ "lines.csv": {
+  "source": "data/derived/bus/lines.csv",
+  "sha256": "f6ed79475188a570d05a1c5374bbdeca8739d2d1875ab7e5bc62cebab7ddcc57",
+  "bytes": 35134
+ },
+ "groups_year.csv": {
+  "source": "data/derived/bus/groups_year.csv",
+  "sha256": "552c2144a62dc116ea1b38b8db02dd0ee91e9e5b2783a249cb581d6e289339dd",
+  "bytes": 2779
+ },
+ "line_municipios.csv": {
+  "source": "data/derived/bus/line_municipios.csv",
+  "sha256": "600a1787c746b359affaef0cdd660eb2a69a673acc74172a1b441487be85a20b",
+  "bytes": 18404
+ },
+ "fleet.csv": {
+  "source": "data/derived/bus/fleet.csv",
+  "sha256": "fbff27865f80476c1515dd02089098a23a5cd0b224351d493625e3779c3ca2ec",
+  "bytes": 71
+ },
+ "irpf_av111_2023.csv": {
+  "source": "data/derived/bus/irpf_av111_2023.csv",
+  "sha256": "dcdc7009f73687e51d8bac0bec56ff867d42a1fe3d7e40dd733913934bb8186f",
+  "bytes": 6961
+ },
+ "routes.geojson": {
+  "source": "data/derived/bus/routes.geojson",
+  "sha256": "fc0725bc6afe6d741956d54576fa92a0a3165aa56c24953e8934e407c7a66690",
+  "bytes": 370491
+ },
+ "stops.geojson": {
+  "source": "data/derived/bus/stops.geojson",
+  "sha256": "0780d28ce2f703cf7ffdddc6f9db8514eda4beb6c736be6c4dc74706b6ff662a",
+  "bytes": 477257
+ }
+}
