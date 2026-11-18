@@ -6,8 +6,8 @@
  },
  "events.json": {
   "source": "data/derived/bus/events.json",
-  "sha256": "582c0c05efd603eb6ca9786e17aed2188087e05bce56468d72a2f9aab23f9355",
-  "bytes": 1907
+  "sha256": "34e83f583ae5bc9b528bf7a92a13be76101110e0f256d01c4b4705a73ba0cc5c",
+  "bytes": 1861
  },
  "system_year.csv": {
   "source": "data/derived/bus/system_year.csv",

@@ -19,15 +19,15 @@ EVENTS = [
     {"date": "2024-01-01", "label_es": "Los títulos Bidai 50, Bidai 70 y Bidai Oro empiezan a valer en Bizkaibus",
      "kind": "point", "data_check": "first month with B50/B70/BORO riders > 0 in the ODB riders files",
      "sources": ["https://www.deia.eus/bizkaia/2023/12/29/bizkaibus-incorpora-1-enero-titulos-7692690.html"]},
-    # The 50 % discount on Bizkaibus Barik titles (Creditrans, Gizatrans) began on 2022-09-01 (DFB Consejo de
-    # Gobierno, 24 Aug 2022) and was renewed without a break: 1 Jan-30 Jun 2023 (DFB anuncio, acuerdo of
-    # 27 Dec 2022), to the end of 2023 (COPE 27 Jun 2023), to 13 Jan 2024 (Deia 29 Dec 2023), 14 Jan 2024 to
-    # 13 Jan 2025 (DFB news 11 Jan 2024), then to 30 Jun 2025 (Deia 19 Feb 2025). From 2025-07-01 it is 40 %
-    # on Creditrans and Gizatrans, extended to 2026-12-31 (Bizkaibus notice, 16 Apr 2026). So the 2022
-    # baseline already has four discounted months and the discount cannot explain the 2024 jump.
+    # The 50 % discount on Bizkaibus Barik titles (Creditrans, Gizatrans) began on 2022-09-01 (Deia 31 Aug 2022:
+    # Bizkaibus at 48 cents a trip from 1 Sep to 31 Dec 2022) and was renewed without a break: 1 Jan-30 Jun 2023
+    # (DFB anuncio, acuerdo of 27 Dec 2022), to the end of 2023 (COPE 27 Jun 2023), to 13 Jan 2024 (Deia 29 Dec
+    # 2023), 14 Jan 2024 to 13 Jan 2025 (DFB news 11 Jan 2024), then to 30 Jun 2025 (Deia 19 Feb 2025). From
+    # 2025-07-01 it is 40 % on Creditrans and Gizatrans, extended to 2026-12-31 (Bizkaibus notice, 16 Apr 2026). So
+    # the 2022 baseline already has four discounted months and the discount cannot explain the 2024 jump.
     {"date": "2022-09-01", "end": "2025-06-30", "kind": "range",
      "label_es": "Descuento del 50 % en los títulos Barik (Creditrans y Gizatrans)",
-     "sources": ["https://www.bizkaia.eus/es/web/bizkaibus/-/reducci%C3%93n-de-tarifas-bizkaibus-del-50-entre-el-1-de-septiembre-y-el-31-de-diciembre-de-2022",
+     "sources": ["https://www.deia.eus/bizkaia/2022/08/31/seran-precios-transporte-publico-bizkaia-5964428.html",
                  "https://www.bizkaia.eus/documents/2455483/10078944/07+Anuncio+Bizkaibus+descuentos+50+tarifas.pdf",
                  "https://www.cope.es/actualidad/espana/noticias/bizkaibus-bilbobus-mantendran-descuento-del-ininterrumpidamente-hasta-fin-ano-20230627_2785732",
                  "https://www.deia.eus/bizkaia/2023/12/29/bizkaibus-incorpora-1-enero-titulos-7692690.html",

@@ -3,10 +3,11 @@
 **Categoría:** (a) Visualización de datos
 **Autor:** Sergio Fernández Rubio
 **Panel:** https://geiserx.github.io/bizkaia-datos-2026/panel/
+**Repositorio:** https://github.com/GeiserX/bizkaia-datos-2026
 
 ## Descripción
 
-Entre 2022 y 2025, los viajes en las cinco concesiones de Bizkaibus que publica Open Data Bizkaia crecieron un 41,4 %, mientras que las expediciones programadas de esas mismas líneas solo subieron un 1,4 %. La subida va más allá de la recuperación tras la pandemia, porque enero y febrero de 2026 suman un 27,4 % más de viajes que los de 2020, los últimos meses antes del confinamiento. El mayor salto, un 15,7 %, llegó en 2024, el año en que Bizkaibus se sumó a los títulos Bidai. La rebaja del 50 % en los títulos Barik no lo explica, porque ya se aplicaba desde septiembre de 2022. Este panel interactivo cuenta esa diferencia con los datos de viajeros, expediciones y rutas de Open Data Bizkaia:
+Entre 2022 y 2025, los viajes en las cinco concesiones de Bizkaibus que publica Open Data Bizkaia crecieron un 41,4 %, mientras que las expediciones programadas de esas mismas líneas solo subieron un 1,4 %. La subida va más allá de la recuperación tras la pandemia, porque enero y febrero de 2026 suman un 27,4 % más de viajes que los de 2020, los últimos meses antes del confinamiento. El mayor salto de esos tres años, un 15,7 %, llegó en 2024, el año en que Bizkaibus se sumó a los títulos Bidai. La rebaja del 50 % en los títulos Barik no lo explica, porque ya se aplicaba desde septiembre de 2022. Este panel interactivo cuenta esa diferencia con los datos de viajeros, expediciones y rutas de Open Data Bizkaia:
 - **¿Y tu línea?** Busca tu línea o tu municipio y la ves en un mapa coloreado por viajes por expedición programada (con un selector de año que se puede reproducir) o por cambio de viajes de 2022 a 2025. La ficha dice en qué puesto queda la línea frente a las demás.
 - **Por título.** Sigue mes a mes con qué título se viaja, con la llegada de Bidai y los periodos de rebaja de Barik marcados.
 - **Por línea.** Compara cada línea en un gráfico de dispersión, en los grupos de líneas, en un mapa de calor con toda la red año a año y en una tabla ordenable.
@@ -16,7 +17,7 @@ El panel separa lo programado de lo recorrido (los kilómetros de las memorias d
 
 ## Capturas
 
-Todas están en `entregas/a-dashboard/screens/`, en tema oscuro:
+Todas están en https://github.com/GeiserX/bizkaia-datos-2026/tree/main/entregas/a-dashboard/screens, en tema oscuro:
 
 | Fichero | Qué muestra |
 |---|---|
@@ -41,5 +42,5 @@ Todas están en `entregas/a-dashboard/screens/`, en tema oscuro:
 
 ## Documentación
 
-- **Informe técnico.** Datos, proceso y herramientas en `entregas/a-dashboard/informe-tecnico.md`.
-- **Programa de datos.** Está en `pipeline/bus/`. Cada cifra, con su definición y su fuente, está en `data/derived/bus/numbers.json`; el anexo del informe técnico enlaza cada cifra de esta ficha con su entrada.
+- **Informe técnico.** Datos, proceso y herramientas en https://github.com/GeiserX/bizkaia-datos-2026/blob/main/entregas/a-dashboard/informe-tecnico.md.
+- **Programa de datos.** Está en https://github.com/GeiserX/bizkaia-datos-2026/tree/main/pipeline/bus. Cada cifra, con su definición y su fuente, está en https://github.com/GeiserX/bizkaia-datos-2026/blob/main/data/derived/bus/numbers.json; el anexo del informe técnico enlaza cada cifra de esta ficha con su entrada.

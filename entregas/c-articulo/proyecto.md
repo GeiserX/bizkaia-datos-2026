@@ -22,15 +22,26 @@ La investigación responde además a la pregunta que sigue: si esas granjas desa
 ## Cómo usa los datos
 
 - **Tres series de Open Data Bizkaia** (registro de explotaciones ganaderas, nacimientos de ganado y declaración de superficies) son la base del análisis.
-- **Tres fuentes construidas de forma distinta siguen cayendo después del cambio de registro de 2023**, comparadas en la misma ventana 2023-2025: el registro deduplicado (−5,7 % en registros, −11,8 % en cabezas), la leche producida según el Gobierno Vasco (−11,0 %) y los nacimientos con código REGA (explotaciones con 10 o más terneros Frisona: de 63<!--rural.births.dairy_proxy_farms.2023--> a 53<!--rural.births.dairy_proxy_farms.2025-->, −15,9 %).
+- **Tres fuentes construidas de forma distinta bajan entre 2023 y 2025**, la ventana posterior al cambio de registro de 2023: el registro deduplicado (−5,7 % en registros, −11,8 % en cabezas), la leche producida según el Gobierno Vasco (−11,0 %) y los nacimientos con código REGA (explotaciones con 10 o más terneros Frisona: de 63<!--rural.births.dairy_proxy_farms.2023--> a 53<!--rural.births.dairy_proxy_farms.2025-->, −15,9 %).
 - **Fuentes complementarias:** producción de leche del Gobierno Vasco (de 57,7 millones de litros en 2021 a 44,2 en 2025) y Censos Agrarios de Eustat e INE.
 - **Seis gráficos** propios, en versión de pantalla e impresión.
 - **Recuadro de metodología y límites:** deduplicación, cambio de registro del ejercicio 2023, reetiquetado frente a cierre (con su prueba de sensibilidad), registro frente a censo.
 - **Resumen en euskera** («Laburpena») al principio del artículo.
+- **Citas:** todas son declaraciones ya publicadas, con su medio y su fecha. El 8 de noviembre de 2026 pedimos declaraciones por escrito a ENBA Bizkaia, a EHNE Bizkaia y a la Diputación; ninguno respondió antes del cierre, el 17 de noviembre, así que el artículo no incluye entrevistas propias.
 - **Trazabilidad:** cada cifra del texto se comprueba automáticamente contra el fichero de cifras generado por el programa, con su fuente y su definición; las cifras pequeñas o ambiguas llevan su identificador exacto en el texto fuente.
 
 ## Contenido de la entrega
 
-1. Artículo (página web y PDF).
+1. Artículo (página web y PDF): `articulo.pdf`. El PDF completo va a continuación de esta hoja.
 2. Informe técnico (datos, proceso, herramientas): `informe-tecnico.md`.
-3. Capturas de pantalla de la página: _pendientes_.
+3. Capturas de pantalla de la página, en la carpeta `screens/`. Las genera `articulo/pdf.mjs` desde `articulo/index.html`, la misma página que se publica, tal como se ve en pantalla (tema oscuro):
+
+| Fichero | Qué muestra |
+|---|---|
+| `desktop-portada.png` | Titular, entradilla, firma y resumen en euskera (escritorio, 1280 px) |
+| `desktop-grafico-karrantza.png` | Gráfico 2: explotaciones de leche en Karrantza y en el resto de Bizkaia |
+| `desktop-grafico-parcelas.png` | Gráfico 3: qué figura en 2025 en las parcelas que eran de leche en 2023 |
+| `desktop-grafico-terneros.png` | Gráfico 4: terneros nacidos por raza, 2023-2025 |
+| `desktop-metodologia.png` | Recuadro de metodología y límites, completo |
+| `movil-portada.png` | Titular y entradilla en un móvil (390 px) |
+| `movil-grafico-karrantza.png` | Gráfico 2 en un móvil: el gráfico se desplaza en horizontal |

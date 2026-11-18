@@ -257,18 +257,18 @@
   "caveat": ""
  },
  {
-  "id": "art.births.cohort2023_mestizo_extra_2025_approx",
-  "value": 140,
+  "id": "art.births.cohort2023_mestizo_calves.change_2023_2025_approx",
+  "value": 30,
   "unit": "terneros",
-  "label_es": "Orden de magnitud de los terneros cruzados de más en las explotaciones lecheras de 2023, en 2025",
-  "definition": "(cuota 2025 − cuota 2023) × terneros de esas explotaciones en 2025 (3403, births_summary.csv), = 143, redondeado a la decena. Sale de: rural.births.cohort2023_mestizo_share.2023, rural.births.cohort2023_mestizo_share.2025.",
+  "label_es": "Terneros cruzados de más en las explotaciones lecheras de 2023, de 2023 a 2025 (número absoluto, aproximado)",
+  "definition": "cuota 2025 × terneros 2025 (3403) − cuota 2023 × terneros 2023 (3761), de births_summary.csv, = 32 (28 a 36 con el redondeo de las cuotas), redondeado a la decena. Sale de: rural.births.cohort2023_mestizo_share.2023, rural.births.cohort2023_mestizo_share.2025.",
   "datasets": [
    "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 1ee93017-6677-4423-b671-0a1d87ea801f)",
    "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 3a88be53-a787-4c33-ad70-c2ac11fa7721)",
    "ODB explotaciones-ganaderas (Nacimientos de ganado, resource 55d8841b-a394-4f0b-b43f-cef8626c6d20)"
   ],
   "script": "articulo/cifras.py",
-  "caveat": "Aproximación: solo da el orden de magnitud."
+  "caveat": "Aproximación: las cuotas publicadas llevan un decimal."
  },
  {
   "id": "art.transition_cattle_2023_2025.new_in_blank_parcel_municipio",
@@ -299,6 +299,20 @@
   ],
   "script": "articulo/cifras.py",
   "caveat": ""
+ },
+ {
+  "id": "art.cattle_dairy_records_blank_parcel_muskiz.2023",
+  "value": 3,
+  "unit": "registros",
+  "label_es": "…de ellos, registros de vacuno de leche sin parcela en 2023 en Muskiz",
+  "definition": "Registros sin parcela en 2023 cuyo código de municipio es 071 (Muskiz).",
+  "datasets": [
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 5e8ba349-5c96-4f9f-aea5-2c66d7254db4)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource eb3e2788-5866-4c10-808f-5307e58566ef)",
+   "ODB explotaciones-ganaderas (Registro de explotaciones ganaderas, resource 17485c6f-83c8-4f7d-922c-d0a1272f37c4)"
+  ],
+  "script": "articulo/cifras.py",
+  "caveat": "Muskiz sigue con explotaciones de leche en 2025 (art.dairy_cattle_records_muskiz.2025)."
  },
  {
   "id": "art.cattle_dairy_records_blank_parcel_left_dairy.2025",

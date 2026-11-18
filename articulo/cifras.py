@@ -107,13 +107,20 @@ def comparisons() -> None:
     add("art.births.cohort2023_mestizo_share.change_pts", round(v(b) - v(a), 1), "puntos",
         "Subida de la cuota de terneros cruzados en las explotaciones lecheras de 2023, de 2023 a 2025", "2025 − 2023.", [a, b])
     with open(DER / "births_summary.csv") as fh:
-        cohort25 = int({r["ejercicio"]: r for r in csv.DictReader(fh)}["2025"]["cohort2023_calves"])
-    extra = (v(b) - v(a)) / 100 * cohort25
-    add("art.births.cohort2023_mestizo_extra_2025_approx", int(round(extra, -1)), "terneros",
-        "Orden de magnitud de los terneros cruzados de más en las explotaciones lecheras de 2023, en 2025",
-        f"(cuota 2025 − cuota 2023) × terneros de esas explotaciones en 2025 ({cohort25}, births_summary.csv), "
-        f"= {extra:.0f}, redondeado a la decena.", [a, b],
-        "Aproximación: solo da el orden de magnitud.")
+        bs = {r["ejercicio"]: r for r in csv.DictReader(fh)}
+    calves23, calves25 = int(bs["2023"]["cohort2023_calves"]), int(bs["2025"]["cohort2023_calves"])
+    # Terneros cruzados en números absolutos: cuota × terneros de esas mismas explotaciones, cada año.
+    # Las cuotas vienen redondeadas a un decimal; el intervalo cubre ese redondeo.
+    mest = lambda share, n: share / 100 * n  # noqa: E731
+    extra = mest(v(b), calves25) - mest(v(a), calves23)
+    lo = mest(v(b) - 0.05, calves25) - mest(v(a) + 0.05, calves23)
+    hi = mest(v(b) + 0.05, calves25) - mest(v(a) - 0.05, calves23)
+    check(25 <= lo and hi <= 40, f"terneros cruzados de más fuera de «unos 30»: {lo:.0f} a {hi:.0f}")
+    add("art.births.cohort2023_mestizo_calves.change_2023_2025_approx", int(round(extra, -1)), "terneros",
+        "Terneros cruzados de más en las explotaciones lecheras de 2023, de 2023 a 2025 (número absoluto, aproximado)",
+        f"cuota 2025 × terneros 2025 ({calves25}) − cuota 2023 × terneros 2023 ({calves23}), de births_summary.csv, "
+        f"= {extra:.0f} ({lo:.0f} a {hi:.0f} con el redondeo de las cuotas), redondeado a la decena.", [a, b],
+        "Aproximación: las cuotas publicadas llevan un decimal.")
 
 
 def parcel_checks() -> None:
@@ -144,6 +151,13 @@ def parcel_checks() -> None:
         add("art.cattle_dairy_records_blank_parcel.2023", len(recs_blank), "registros",
             "Registros de vacuno de leche de 2023 con fila sin parcela (no emparejables)",
             "Registros deduplicados con alguna fila de leche sin polígono o parcela.", ["registro bruto"])
+        muskiz = recs_blank[recs_blank.codigo == "071"]
+        check(len(muskiz) == 3 and set(muskiz.municipio.str.upper()) == {"MUSKIZ"},
+              f"se esperaban 3 registros sin parcela en Muskiz (071), hay {len(muskiz)}; revisa el texto")
+        add("art.cattle_dairy_records_blank_parcel_muskiz.2023", len(muskiz), "registros",
+            "…de ellos, registros de vacuno de leche sin parcela en 2023 en Muskiz",
+            "Registros sin parcela en 2023 cuyo código de municipio es 071 (Muskiz).", ["registro bruto"],
+            "Muskiz sigue con explotaciones de leche en 2025 (art.dairy_cattle_records_muskiz.2025).")
         later = u[(u.year == 2025) & (u.especie == esp) & (u.calificacion == R.LECHE)]
         gone = recs_blank[~recs_blank.codigo.isin(set(later.codigo))]
         add("art.cattle_dairy_records_blank_parcel_left_dairy.2025", len(gone), "registros",

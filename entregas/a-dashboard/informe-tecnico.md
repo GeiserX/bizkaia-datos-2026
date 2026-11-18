@@ -28,7 +28,7 @@ Cada descarga queda anotada en `data/raw/MANIFEST.tsv`, con la dirección, la ho
 - **Acuerdos y avisos de la Diputación, y prensa, solo para fechar las políticas tarifarias:**
   - Los títulos Bidai valen en Bizkaibus desde el 1 de enero de 2024: https://www.deia.eus/bizkaia/2023/12/29/bizkaibus-incorpora-1-enero-titulos-7692690.html. Los datos lo confirman, porque enero de 2024 es el primer mes con viajes Bidai.
   - La rebaja del 50 % en los títulos Barik de Bizkaibus (Creditrans y Gizatrans) empezó el 1 de septiembre de 2022 y se prorrogó sin cortes hasta el 30 de junio de 2025:
-    - aviso de Bizkaibus sobre el acuerdo del Consejo de Gobierno de 24 de agosto de 2022, del 1 de septiembre al 31 de diciembre de 2022: https://www.bizkaia.eus/es/web/bizkaibus/-/reducci%C3%93n-de-tarifas-bizkaibus-del-50-entre-el-1-de-septiembre-y-el-31-de-diciembre-de-2022
+    - del 1 de septiembre al 31 de diciembre de 2022, con el viaje en Bizkaibus a 48 céntimos (Deia, 31 de agosto de 2022): https://www.deia.eus/bizkaia/2022/08/31/seran-precios-transporte-publico-bizkaia-5964428.html
     - anuncio de la Diputación, del 1 de enero al 30 de junio de 2023: https://www.bizkaia.eus/documents/2455483/10078944/07+Anuncio+Bizkaibus+descuentos+50+tarifas.pdf
     - prórroga hasta el final de 2023: https://www.cope.es/actualidad/espana/noticias/bizkaibus-bilbobus-mantendran-descuento-del-ininterrumpidamente-hasta-fin-ano-20230627_2785732
     - el 50 % sigue hasta el 13 de enero de 2024 (artículo de Deia citado arriba)

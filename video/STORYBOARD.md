@@ -44,4 +44,4 @@ Every figure on screen is drawn from `data/derived/bus/numbers.json` through `N(
 
 ## Basque subtitles
 
-[`video/subtitles.py`](subtitles.py) holds one cue per text block with the Spanish line and its Basque translation, timed to the text's life on screen as (scene, start, end) offsets, and writes `entregas/b-video/video.eu.srt` (plus a Spanish twin, `video.es.srt`, for review) with the same rounded `N()` figures. It fails on any number that is not from numbers.json or the events.json labels, on any cue faster than 17 characters per second or shorter than 1.5 s, and on overlapping cues. The Basque text needs a native speaker's review before filing.
+[`video/subtitles.py`](subtitles.py) holds one cue per text block with the Spanish line and its Basque translation, timed to the text's life on screen as (scene, start, end) offsets, and writes `entregas/b-video/video.eu.srt` (plus a Spanish twin, `video.es.srt`, for review) with the same rounded `N()` figures. It fails on any number that is not from numbers.json or the events.json labels, on any cue faster than 17 characters per second or shorter than 1.5 s, and on overlapping cues.

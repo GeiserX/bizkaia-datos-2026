@@ -23,6 +23,18 @@ El vídeo cuenta esa diferencia en nueve escenas:
 8. **Qué significa.** Lo que los datos dicen y lo que no dicen, y una pregunta para 2026: ese año las expediciones programadas crecen un 2,9 % y los viajes del primer semestre un 9,1 %. ¿Crecerá la oferta al ritmo de los viajes?
 9. **Créditos.** Conjuntos de datos con su título en el portal, fuentes complementarias, herramientas y autor.
 
+## Fotogramas
+
+Fotogramas sacados del vídeo final, sin retocar.
+
+| Archivo | Qué se ve |
+|---|---|
+| `contact-sheet.png` | Hoja de contactos: un fotograma de cada momento del vídeo, en orden. |
+| `fotogramas/01-gancho.png` | El gancho (0:07): la cifra de 2025 y las dos barras, viajes y expediciones programadas. |
+| `fotogramas/04-recuperacion.png` | La recuperación (0:46): la serie mensual, la llegada de Bidai y los descuentos en Barik. |
+| `fotogramas/06-oferta.png` | La oferta (1:14): demanda y oferta con el mismo periodo y el mismo perímetro. |
+| `fotogramas/08-a3136.png` | Una línea (1:43): el mapa de la A3136 y sus cifras. |
+
 ## Por qué así
 
 - **Una sola idea que se repite.** Naranja es demanda y azul es oferta, en todas las escenas. Quien ve el vídeo aprende el código en los primeros diez segundos.

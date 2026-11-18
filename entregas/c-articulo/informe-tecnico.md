@@ -37,7 +37,7 @@ Cada fichero del registro se llama por su fecha de extracción, un año después
 
 ### 1.2 Datos complementarios (otras fuentes públicas, solo como complemento)
 
-- **Gobierno Vasco**, Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca: «Producción y destino de la leche de ganado bovino de la C.A. de Euskadi», en miles de litros, 2009-2025. Página del año 2025: https://www.euskadi.eus/bovino-efectivos-producciones-ganaderas/web01-a2estadi/es/ (fichero «Producción de leche bovino de la CAE por destino según Territorio Histórico», https://www.nasdap.net/estadisticas/datos/Bov_producleche_25.csv). Años anteriores: https://www.euskadi.eus/estadistica/produccion-y-destino-de-la-leche-de-ganado-bovino-de-la-c-a-de-euskadi/web01-a3estaee/es/ . Ficheros anuales: `https://www.nasdap.net/estadisticas/datos/Bov_producleche_AA.csv` (AA = 09 a 25).
+- **Gobierno Vasco**, Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca: «Producción y destino de la leche de ganado bovino de la C.A. de Euskadi», en miles de litros, 2009-2025. Página del año 2025: https://www.euskadi.eus/bovino-efectivos-producciones-ganaderas/web01-a2estadi/es/ (fichero «Producción de leche bovino de la CAE por destino según Territorio Histórico», https://www.nasdap.net/estadisticas/datos/Bov_producleche_25.csv). Años anteriores: https://www.euskadi.eus/estadistica/produccion-y-destino-de-la-leche-de-ganado-bovino-de-la-c-a-de-euskadi/web01-a3estaee/es/. Ficheros anuales: `https://www.nasdap.net/estadisticas/datos/Bov_producleche_AA.csv` (AA = 09 a 25).
 - **Eustat**, Censo Agrario 1989, 1999 y 2009, ganado bovino por tipo: https://www.eustat.eus/bankupx/Resources/PX/Databases/DB/PX_102141_cca_gan01.px
 - **INE**, Censo Agrario 2020, tabla 52057 «Explotaciones ganaderas por tipo de ganado y OTE»: https://www.ine.es/jaxi/files/tpx/es/px/52057.px
 
@@ -45,7 +45,7 @@ En el fichero de cifras, las cifras de estas fuentes llevan identificadores `rur
 
 ### 1.3 Publicaciones citadas como contexto
 
-Prensa y análisis sectoriales enlazados en la lista de fuentes del artículo (Ferias y Mercados, Radio Nervión, elDiario.es, Agronews Castilla y León, Deia). Solo se usan para contexto y para citas textuales publicadas; ninguna cifra del análisis procede de ellas. Hasta la fecha de este informe no se ha entrevistado a nadie: las citas son declaraciones ya publicadas, con su medio y su fecha. Hemos preparado preguntas por escrito para la S.A.T. Valle de Karrantza, ENBA y EHNE Bizkaia, el departamento foral de Medio Natural y Agricultura y el equipo de Open Data Bizkaia; si llegan respuestas antes del cierre, se citarán con nombre y fecha y se anotará aquí quién respondió.
+Prensa y análisis sectoriales enlazados en la lista de fuentes del artículo (Ferias y Mercados, Radio Nervión, elDiario.es, Agronews Castilla y León, Deia). Solo se usan para contexto y para citas textuales publicadas; ninguna cifra del análisis procede de ellas. El 8 de noviembre de 2026 pedimos declaraciones por escrito a ENBA Bizkaia (bizkaia@enba.eus), a EHNE Bizkaia (bizkaia@ehnebizkaia.eus) y al Departamento de Medio Natural y Agricultura de la Diputación Foral de Bizkaia, a través de su área de prensa (bizkaimedia@bizkaia.eus) y con copia al Servicio de Ganadería. Ninguno respondió antes del cierre, el 17 de noviembre de 2026. No pudimos escribir a la S.A.T. Valle de Karrantza porque no tiene una dirección de contacto pública. Por eso el artículo no incluye entrevistas propias: todas las citas son declaraciones ya publicadas, con su medio y su fecha.
 
 ## 2. Proceso de trabajo
 
@@ -101,7 +101,7 @@ Toda cifra que aparece en el artículo o en sus gráficos es una entrada de `dat
 - **Python 3** con **uv** (entorno reproducible con `uv.lock`), **pandas** y **numpy** para el análisis, **requests** para las descargas y **matplotlib** para los gráficos.
 - **API CKAN** de Open Data Bizkaia (`package_show`) para localizar y validar los recursos.
 - Un lector propio de ficheros **PC-Axis** (`.px`) para las tablas de Eustat y del INE, sin dependencias adicionales.
-- **Chromium** controlado con **Playwright** para imprimir la versión PDF desde la página web.
+- **Chromium** controlado con **Playwright** para imprimir la versión PDF desde la página web y hacer las capturas de pantalla.
 - Paleta de colores comprobada para daltonismo y contraste; versión oscura para pantalla y clara para impresión.
 
 ### Cómo reproducirlo
@@ -111,7 +111,7 @@ uv run python pipeline/rural/run.py      # descarga, controles y fichero de cifr
 uv run python articulo/cifras.py         # cifras propias del artículo (articulo/numbers.json)
 uv run python articulo/charts.py         # gráficos (oscuro y claro)
 uv run python articulo/build.py          # comprobación de cifras y página web
-node articulo/pdf.mjs                    # PDF A4
+node articulo/pdf.mjs                    # PDF A4 y capturas de pantalla
 ```
 
 ## 4. Ficheros entregados
@@ -120,5 +120,6 @@ node articulo/pdf.mjs                    # PDF A4
 - `articulo/numbers.json` y `articulo/trazabilidad.csv`: cifras propias del artículo y tabla de trazabilidad de cada número.
 - `articulo/index.html`: página web autocontenida (tema oscuro, hoja de impresión clara).
 - `entregas/c-articulo/articulo.pdf`: versión para imprimir, A4.
+- `entregas/c-articulo/screens/`: capturas de pantalla de la página, en escritorio y en móvil.
 - `articulo/fig/`: los seis gráficos, en versión oscura y clara.
 - `data/derived/rural/`: fichero de cifras y tablas derivadas (solo agregados; sin códigos REGA, identificadores de animales ni datos personales).

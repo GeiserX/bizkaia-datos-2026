@@ -151,7 +151,8 @@ def inline(s: str) -> str:
     s = re.sub(r"% (?=\d)", "%\u00a0", s)  # euskera: «% 15,4»
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
-    s = re.sub(r"(https?://[^\s<]+)", r'<a href="\1">\1</a>', s)
+    # La puntuación que sigue a una URL («…/es/.», «…csv,») no forma parte del enlace.
+    s = re.sub(r"(https?://[^\s<]*[^\s<.,;:)])", r'<a href="\1">\1</a>', s)
     return s
 
 

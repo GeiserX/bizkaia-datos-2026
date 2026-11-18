@@ -358,7 +358,7 @@ def s_chart(c, t):
         m = N("bidai_first_month", "month")
         txt(c, sx - 16, sy, m[0].upper() + m[1:], 26, TXT, 700, ha="right", va="top", t=t,
             t0=19.6, out=35, pad=True)
-        txt(c, sx - 16, sy + 38, ev_point["label_es"].replace(" empiezan", "\nempiezan"), 22, TXT2,
+        txt(c, sx - 16, sy + 50, ev_point["label_es"].replace(" empiezan", "\nempiezan"), 22, TXT2,
             400, ha="right", va="top", t=t, t0=19.9, out=35, pad=True)
         for k, ev in enumerate(bands):
             bx, _ = to_stage(ax, date_index(ev["date"]), 0)
@@ -379,7 +379,7 @@ def s_chart(c, t):
         ax.scatter([pk], [value("record_month_riders")], s=700 * q, facecolors="none",
                    edgecolors=TXT, linewidths=2, alpha=q * c.alpha, zorder=6)
         m = N("record_month", "month")
-        txt(c, sx - 40, sy - 50, m[0].upper() + m[1:], 40, TXT, 700, ha="right", t=t, t0=36.0,
+        txt(c, sx - 40, sy - 64, m[0].upper() + m[1:], 40, TXT, 700, ha="right", t=t, t0=36.0,
             out=38.4, pad=True)
         txt(c, sx - 40, sy - 8, f"{N('record_month_riders')} viajes, récord de la serie", 30,
             ORANGE_T, 600, ha="right", t=t, t0=36.4, out=38.4, pad=True)
@@ -717,8 +717,9 @@ def ink_boxes(tx, renderer):
 
 
 def check():
-    """Draw every 3rd frame; fail on any number not from numbers.json, on text outside the frame and
-    on two visible texts (alpha >= 0.5) whose boxes overlap."""
+    """Draw every 3rd frame; fail on any number not from numbers.json, on text outside the frame, on
+    two visible texts (alpha >= 0.5) whose boxes overlap, and on a padded text's backing box that
+    covers the ink of another visible text."""
     fig = make_fig()
     log = []
     c = Ctx(fig, log)
@@ -727,21 +728,32 @@ def check():
     for i in range(0, int(TOTAL * FPS), 3):
         draw(c, i / FPS)
         if i % 15 == 0:
-            boxes = []
-            for tx in c.st.texts:
+            boxes, pads = [], []
+            for n, tx in enumerate(c.st.texts):
                 bb = tx.get_window_extent(renderer)
                 if bb.x0 < -1 or bb.x1 > W + 1 or bb.y0 < -1 or bb.y1 > H + 1:
                     overflow.append((i / FPS, tx.get_text()[:60], [round(v) for v in bb.extents]))
                 if (tx.get_alpha() or 0) >= 0.5:
-                    boxes += [(tx.get_text(), b) for b in ink_boxes(tx, renderer)]
-            for k, (s1, b1) in enumerate(boxes):
-                for s2, b2 in boxes[k + 1:]:
+                    boxes += [(tx.get_text(), b, n) for b in ink_boxes(tx, renderer)]
+                    if tx.get_bbox_patch() is not None:
+                        tx.update_bbox_position_size(renderer)
+                        pads.append((tx.get_text(), tx.get_bbox_patch().get_window_extent(renderer).extents, n))
+            for k, (s1, b1, _) in enumerate(boxes):
+                for s2, b2, _ in boxes[k + 1:]:
                     if s1 == s2:
                         continue  # lines of the same text block
                     ox = min(b1[2], b2[2]) - max(b1[0], b2[0])
                     oy = min(b1[3], b2[3]) - max(b1[1], b2[1])
                     if ox > 2 and oy > 2:
                         overlap.append((i / FPS, s1[:40], s2[:40]))
+            for s1, b1, n1 in pads:  # an opaque pad hides the ink of any text drawn before it
+                for s2, b2, n2 in boxes:
+                    if s1 == s2 or n2 > n1:
+                        continue
+                    ox = min(b1[2], b2[2]) - max(b1[0], b2[0])
+                    oy = min(b1[3], b2[3]) - max(b1[1], b2[1])
+                    if ox > 0 and oy > 0:
+                        overlap.append((i / FPS, "pad of " + s1[:34], s2[:40]))
     reg_tokens = set()
     for s in REGISTERED:
         reg_tokens.update(numeric_tokens(s))
