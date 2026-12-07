@@ -40,7 +40,7 @@ pages/         portada y página del vídeo de la web
 
 ## Apoya este proyecto
 
-**Publicidad.** Los enlaces de alojamiento de abajo son enlaces de afiliado: si te registras con ellos, el autor recibe una comisión sin coste extra para ti.
+**Nota.** Los enlaces de alojamiento de abajo son enlaces de afiliado: si te registras con ellos, el autor recibe una comisión sin coste extra para ti.
 
 - [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20 % de descuento en tu primer plan.
 - [Railway](https://railway.com?referralCode=QfZlHJ): 20 $ de crédito inicial.
